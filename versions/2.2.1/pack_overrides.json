@@ -538,11 +538,11 @@
    },
    "gui.logisticsnetworks.computer.lnet_invalid_file": {
     "value": ".lnet 文件无效：%s",
-    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.3.0 仍是旧英文，1.2.0 没有这个键，公共树那份照旧。"
    },
    "gui.logisticsnetworks.node.filter.unfilterable": {
     "value": "能量和魔源无法过滤",
-    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「This channel type can't be filtered」改成「Energy and Source can't be filtered」，点明是能量与魔源。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「This channel type can't be filtered」改成「Energy and Source can't be filtered」，点明是能量与魔源。1.3.0 仍是旧英文，1.2.0 没有这个键，公共树那份照旧。"
    }
   },
   "lootr": {

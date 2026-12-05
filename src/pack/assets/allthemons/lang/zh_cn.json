@@ -248,5 +248,7 @@
   "jukebox_song.allthemons.vanville_town": "GameChops - 朝香镇",
   "jukebox_song.allthemons.verdanturf_town": "GameChops - 绿茵镇",
   "jukebox_song.allthemons.water_type": "GameChops - 水属性",
-  "allthemons.commands.fix_tethers.fainted": "你有 %s 只宝可梦处于濒死状态——治好它们之前，牧场不会接收"
+  "allthemons.commands.fix_tethers.fainted": "你有 %s 只宝可梦处于濒死状态——治好它们之前，牧场不会接收",
+  "config.jade.plugin_allthemons.catch_indicator_name": "万物宝可梦 - 捕获指示器宝可梦名称",
+  "item.allthemons.pokemon_egg.heated": "已加热，孵化速度加倍"
 }

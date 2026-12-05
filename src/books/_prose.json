@@ -894,6 +894,10 @@
   "sha1": "7feeb952afdf3423967cc5e431939b08c66a52f3",
   "src": "assets/extendedae/ae2guide/epp_intro/upgrade_items.md"
  },
+ "assets/extendedae/ae2guide/_zh_cn/epp_intro/vacuum_interface.md": {
+  "sha1": "d4cfbbe795a64a29b6201fff7ae7aec25064aac1",
+  "src": "assets/extendedae/ae2guide/epp_intro/vacuum_interface.md"
+ },
  "assets/extendedae/ae2guide/_zh_cn/epp_intro/void_cell.md": {
   "sha1": "0cda762626e7a483ceb2285d8dba8d9adaf107e0",
   "src": "assets/extendedae/ae2guide/epp_intro/void_cell.md"
@@ -1005,6 +1009,22 @@
  "assets/little_big_redstone/guide/_zh_cn/sticky_notes.md": {
   "sha1": "e07eb53dbc86346198a85cec4154fef9fbb7aeeb",
   "src": "assets/little_big_redstone/guide/sticky_notes.md"
+ },
+ "assets/logisticsnetworks/guides/logisticsnetworks/guide/_zh_cn/integrations/building-gadgets.md": {
+  "sha1": "a82a1d5bd5625dc67621d54889e9e76f29fa7798",
+  "src": "assets/logisticsnetworks/guides/logisticsnetworks/guide/integrations/building-gadgets.md"
+ },
+ "assets/logisticsnetworks/guides/logisticsnetworks/guide/_zh_cn/integrations/computercraft.md": {
+  "sha1": "5269104c07f7aed327303e25ef49a99ed9e9e17a",
+  "src": "assets/logisticsnetworks/guides/logisticsnetworks/guide/integrations/computercraft.md"
+ },
+ "assets/logisticsnetworks/guides/logisticsnetworks/guide/_zh_cn/integrations/curios.md": {
+  "sha1": "ecf14742ae2c5e36626f5be4d9598168c2e0b952",
+  "src": "assets/logisticsnetworks/guides/logisticsnetworks/guide/integrations/curios.md"
+ },
+ "assets/logisticsnetworks/guides/logisticsnetworks/guide/_zh_cn/integrations/index.md": {
+  "sha1": "c814023f299be4d5e0fc0e160f36b6a8834d6ee8",
+  "src": "assets/logisticsnetworks/guides/logisticsnetworks/guide/integrations/index.md"
  },
  "assets/megacells/ae2guide/_zh_cn/bulk_cell.md": {
   "sha1": "daccec61caf782a0f65aff8cf3e119b2ec9af4ca",

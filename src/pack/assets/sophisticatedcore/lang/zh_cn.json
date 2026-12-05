@@ -17,5 +17,8 @@
   "tooltip.sophisticatedcore.linked_storage.primary": "主链接",
   "tooltip.sophisticatedcore.linked_storage.primary_named": "%s（%s）",
   "tooltip.sophisticatedcore.linked_storage.secondary": "已链接",
-  "tooltip.sophisticatedcore.linked_storage.secondary_named": "%s（%s）"
+  "tooltip.sophisticatedcore.linked_storage.secondary_named": "%s（%s）",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s级经验 %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s级经验 %s"
 }

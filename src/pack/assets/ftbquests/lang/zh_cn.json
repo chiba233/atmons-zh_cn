@@ -773,5 +773,10 @@
   "ftbquests.pinned.visibility.all": "任务与目标",
   "ftbquests.pinned.visibility.hidden": "隐藏",
   "ftbquests.pinned.visibility.quests_only": "仅任务",
-  "key.ftbquests.cycle_pinned_tracker": "切换置顶面板可见性"
+  "key.ftbquests.cycle_pinned_tracker": "切换置顶面板可见性",
+  "key.ftbquests.gui_editor.complete_object": "强制完成悬停对象",
+  "key.ftbquests.gui_editor.reset_object": "强制重置悬停对象",
+  "key.ftbquests.gui_editor.save": "立即保存任务",
+  "ftbquests.file.defaults.reward_team_by_type": "奖励“按类型每队奖励”",
+  "ftbquests.gui.edit_tooltip": "快捷键：Alt + 左键"
 }

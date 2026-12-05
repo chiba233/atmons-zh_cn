@@ -110,6 +110,10 @@
    }
   },
   "apotheosis": {
+   "book.apotheosis.landing": {
+    "value": "欢迎来到神化的世界。$(br2)神化属于 $(#8080FF)Apothic$() 系列模组，这本书把它们全写进来了。$(br2)只有装了对应的模组，相应章节才会出现。",
+    "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把手册首页从「按模块组织、禁用的模块被隐藏」改成「本书涵盖全部 Apothic 系列模组、装了对应模组才显示章节」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
    "text.apotheosis.touched_by_malice": {
     "value": "受恶意侵蚀（x%s）",
     "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把英文从「Touched by Malice」改成「Touched by Malice (x%s)」。这份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
@@ -120,6 +124,10 @@
    }
   },
   "fancymenu": {
+   "fancymenu.overlay.menu_bar.customization.settings.custom_window_title.tooltip": {
+    "value": "设置一个自定义窗口标题，用它来替换\n默认的“Minecraft 1.X.X”标题。\n\n支持占位符。占位符的值变化时，\n标题会自动更新。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 在英文末尾加了两行「Supports placeholders. The title updates automatically when their values change.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
    "fancymenu.decoration_overlays.leaves.color_end.desc": {
     "value": "自定义范围的结束颜色，使用以 # 开头的 HEX 颜色值。",
     "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「The second leaf color, as HEX color, starting with #.」改成「The end color of the Custom Range, as HEX color, starting with #.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"

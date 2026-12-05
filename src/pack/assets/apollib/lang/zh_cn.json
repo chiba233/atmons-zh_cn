@@ -1,0 +1,9 @@
+{
+  "config.apollib.default": "默认：",
+  "config.apollib.done": "保存并关闭",
+  "config.apollib.done.tooltip": "保存更改并关闭界面。",
+  "config.apollib.export": "导出",
+  "config.apollib.export.tooltip": "把当前配置文件导出到剪贴板。",
+  "config.apollib.back": "返回",
+  "config.apollib.back.tooltip": "关闭界面，不保存任何更改。"
+}

@@ -55,12 +55,13 @@ BOOKS=$(find "$COMMON/resourcepacks/ATMons汉化包/assets" \
 # 三个包的模组集合各不相同，同一套映射能落地的份数本来就不一样；拿旧包的数字
 # 卡新包，红的是「模组换了」而不是「汉化少了」，那种红只会逼人去调数字。
 # 基线取不到就红——判据没了不许放行（fail-closed）。
-# build/common 是**版本中立**的公共出货树，一次生成、各版本共用；它的内容由生成时
-# 那一个 ATM_PACK_ROOT 决定，所以基线取正在构建的第一个整合包版本的那一份。
-# （这一段跑在 build_one() 之前，$MC 那时还不存在，只能自己从 MC_VERSIONS 取。）
+# build/common 是版本中立的公共出货树，一次生成、各版本共用，内容由生成时那一个
+# ATM_PACK_ROOT 决定。build.yml 与 release.yml 都拿 versions/ 下 sort -V 的最后一个版本
+# 生成它，所以基线也取这一版。各版基线记的都是用自己的 jar 生成时的实测数，上游删页后
+# 新版的数可以比旧版少，拿旧版的数比会误报。
 # 实测数先打出来再比：基线缺项或记错时，这一行就是该填进去的真值。
 echo "生成物实测：books=${BOOKS:-0} banners=${BANNERS:-0} buttons=${BUTTONS:-0}"
-BASE_MC="${MC_VERSIONS%% *}"
+BASE_MC="$(ls -d versions/[0-9]* | xargs -n1 basename | sort -V | tail -1)"
 BASE_FILE="versions/${BASE_MC}/generated_baseline.txt"
 [ -f "$BASE_FILE" ] || { echo "❌ 缺 $BASE_FILE —— 取不到生成物基线，判不了就不许放行"; exit 1; }
 baseline() {

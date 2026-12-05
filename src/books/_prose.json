@@ -113,7 +113,10 @@
  },
  "assets/ae2/ae2guide/_zh_cn/ae2importexportcard-index.md": {
   "sha1": "00a96a8cb24aad16955e0cbd1228c5bc8fd0e510",
-  "src": "assets/ae2/ae2guide/ae2importexportcard-index.md"
+  "src": "assets/ae2/ae2guide/ae2importexportcard-index.md",
+  "variants": {
+   "9fb2e5546061eabed77ef85ed857d1c2395dadc3": "books-2.2.1"
+  }
  },
  "assets/ae2/ae2guide/_zh_cn/assets/assemblies/import_storage_export_pipe.snbt": {
   "sha1": "56f10b006908f20b8ccd6fe73441a8bee1d608fc",
@@ -1201,15 +1204,24 @@
  },
  "assets/oracle_index/books/oracle-index/.translated/zh_cn/docs/developer/setup.mdx": {
   "sha1": "6ff0a8733e6ec0954c66c62c344a4cc686a11c94",
-  "src": "assets/oracle_index/books/oracle-index/docs/developer/setup.mdx"
+  "src": "assets/oracle_index/books/oracle-index/docs/developer/setup.mdx",
+  "variants": {
+   "71c66890b7e176f5bff1df07a2ac3bc5ab38f889": "books-2.2.1"
+  }
  },
  "assets/oracle_index/books/oracle-index/.translated/zh_cn/docs/search.mdx": {
   "sha1": "a15d0557dadc5982df2a860d8742af0abcc98ddf",
-  "src": "assets/oracle_index/books/oracle-index/docs/search.mdx"
+  "src": "assets/oracle_index/books/oracle-index/docs/search.mdx",
+  "variants": {
+   "429a3f113cf8ddfc6b1ac9922f10d779391b77de": "books-2.2.1"
+  }
  },
  "assets/oracle_index/books/oracle-index/.translated/zh_cn/docs/user_guide.mdx": {
   "sha1": "5d88d2f5cb98ae35f7f43dc9f9180e6a6bf19832",
-  "src": "assets/oracle_index/books/oracle-index/docs/user_guide.mdx"
+  "src": "assets/oracle_index/books/oracle-index/docs/user_guide.mdx",
+  "variants": {
+   "39471995c9d74146ed7016cf9d9df8717a3a755d": "books-2.2.1"
+  }
  },
  "assets/oracle_index/books/oritech/.translated/zh_cn/content/arcane/enchanter_block.mdx": {
   "sha1": "a173c36feb67123bb67a7f9b1f1d768500832fbf",

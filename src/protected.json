@@ -2300,6 +2300,7 @@
     "src/upstream/config/fancymenu/customization/title_screen_layout.txt.json",
     "src/upstream/config/mysticalcustomization/tiers/magical.json.json",
     "src/upstream/kubejs/assets/atm/lang/zh_cn.json.json",
+    "src/upstream/kubejs/assets/compact_machines/lang/zh_cn.json.json",
     "src/upstream/kubejs/assets/compactmachines/lang/zh_cn.json.json",
     "src/upstream/kubejs/data/silentgear/silentgear_traits/advanced_aquatic.json.json",
     "src/upstream/kubejs/data/silentgear/silentgear_traits/advanced_flame_ward.json.json",

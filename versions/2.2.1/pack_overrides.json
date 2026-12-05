@@ -212,6 +212,10 @@
    }
   },
   "logisticsnetworks": {
+   "gui.logisticsnetworks.node.value.batch.energy": {
+    "value": "%s RF",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「%s RF/t」改成「%s RF」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
    "gui.logisticsnetworks.computer.lnet_invalid_file": {
     "value": "无效的 .lnet：%s",
     "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
@@ -256,6 +260,14 @@
    }
   },
   "integratedscripting": {
+   "info_book.integratedscripting.advanced.external_editing.text2": {
+    "value": "脚本文件位于&oworld/integratedscripting/scripting-disks/&r目录下（单人世界见&osaves/&r目录）。各&l脚本磁盘&r分属不同的子目录，目录名称则分别是它们的ID。&l脚本磁盘&r的目录下即是该磁盘中存有的所有脚本文件。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「Script files are accessible via the &oworld/integratedscripting/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」改成「Script files are accessible via the &oworld/integratedscripting/scripting-disks/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "info_book.integratedscripting.terminal.text7": {
+    "value": "编辑器提供有限的语法高亮，并会把第一处语法错误所在的行标成红色。把鼠标悬停在该行上即可看到错误信息。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「While the editor will perform limited syntax highlighting, it is not able to detect syntax errors at this time. Syntax errors will be reported when executing scripts via &lVariable Cards&r.」改成「The editor performs limited syntax highlighting, and marks the line of the first syntax error in red. Hover over that line to see the error message.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
    "info_book.integratedscripting.writing.methods.text4": {
     "value": "例如，全局函数&oitemstackIsStackable&r接受单个&8物品&0参数，并返回一个&9布尔型&0。相应的对象方法为&oisStackable&r，不接受参数。",
     "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「For example, the global function &oite…」改成「For example, the global function &oite…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
@@ -269,6 +281,82 @@
    "arsomega.glyph_desc.glyph_propagate_underfoot": {
     "value": "令法术的剩余部分作用于目标下方的方块。若目标当前正骑乘其他实体，则令剩余部分作用于坐骑。",
     "why": "2.2.1 的 not_enough_glyphs-1.21.1-4.6.4 把英文从「Takes the remainder of the spell and c…」改成「Takes the remainder of the spell and c…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "ftbquests": {
+   "key.ftbquests.gui_quest_panel.add_image": {
+    "value": "插入图片",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Insert Line」改成「Insert Image」。这两个按键名在旧版里是互相写反的。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.ftbquests.gui_quest_panel.add_line": {
+    "value": "插入行",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Insert Image」改成「Insert Line」。这两个按键名在旧版里是互相写反的。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "ftbquests.reward.team_reward": {
+    "value": "每队一份奖励",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Team Reward」改成「Per-Team Reward」。提示框说明开启时整个队伍只发一份，由提交任务的玩家领取。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "ftbquests.gui.saved_as_file": {
+    "value": "任务已保存至客户端 [%s]",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Quests saved on client in %s」改成「Quests saved on client in [%s]」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "sophisticatedstorage": {
+   "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": {
+    "value": "在储罐和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n可以过滤要泵送的流体",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped」改成「Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "item.sophisticatedstorage.xp_pump_upgrade.tooltip": {
+    "value": "在储罐和玩家之间泵送经验",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps experience between Tank upgrade and player」改成「Pumps experience between a tank and the player」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "item.sophisticatedstorage.pump_upgrade.tooltip": {
+    "value": "在储罐和相邻方块之间泵送流体",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps fluids between Tank upgrade and adjacent blocks」改成「Pumps fluids between a tank and adjacent blocks」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "reliquary": {
+   "reliquary.configuration.huntableEntitiesBlacklist": {
+    "value": "被阻挡的追踪实体（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Tracked Entities」改成「Blocked Tracked Entities (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "reliquary.configuration.pushableProjectilesBlacklist": {
+    "value": "被阻挡的弹射物推开（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Push Projectiles」改成「Blocked Push Projectiles (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "reliquary.configuration.pushableEntitiesBlacklist": {
+    "value": "被阻挡的推开实体（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Push Entities」改成「Blocked Push Entities (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "xnet": {
+   "message.xnet.wireless_router.header": {
+    "value": "用路由网络线缆连接到路由器，线缆两端各接一个路由连接器。",
+    "why": "2.2.1 的 xnet-1.21-7.0.9 把英文从「With this block you can connect multiple channels remotely. Connect this to a normal router using a router cable」改成「Link to a Router with Routing Network Cable and a Routing Connector at each end.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "message.xnet.router.header": {
+    "value": "控制器一侧用彩色连接器，路由网络一侧用路由连接器。",
+    "why": "2.2.1 的 xnet-1.21-7.0.9 把英文从「With this block you can connect multiple channels (controllers)」改成「Use colored Connectors for Controllers and Routing Connectors for the routing network.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "cobblemonraiddens": {
+   "message.cobblemonraiddens.raid.no_unique_key": {
+    "value": "加入这场团体战需要 %s！",
+    "why": "2.2.1 的 cobblemonraiddens-neoforge-0.14.4-1.21.1 把英文从「You need a special item to join this raid!」改成「You need %s to join this raid!」。新英文多了一个 %s。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "apokinetics": {
+   "apokinetics.ponder.apokinetic_wrench.text_1": {
+    "value": "主动模式下可打开兼容机器的镶孔。潜行右击空气可切换到被动模式，此时扳手执行普通 Create 扳手的全部操作。潜行对方块使用时，始终保留普通的拆卸功能。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把这条英文改成「Active mode opens sockets on compatible machines. Sneak-right-click empty air to switch to Passive mode for all normal Create Wrench actions. Sneak-use on a block always retains normal pickup.」。公共树那份是按 1.2.0 的英文译的。"
+   },
+   "tooltip.apokinetics.wrench.shift": {
+    "value": "潜行对方块使用，可像普通 Create 扳手一样拆下方块。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把这条英文改成「Sneak-use a block for normal Create Wrench pickup.」。公共树那份是按 1.2.0 的英文译的。"
+   },
+   "gui.apokinetics.factory_scanner.details_empty": {
+    "value": "选中一台机器，即可查看其工序状态与诊断结果。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把英文从「Hover or select a machine to inspect its process state and diagnosis.」改成「Select a machine to inspect its process state and diagnosis.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    }
   }
  },

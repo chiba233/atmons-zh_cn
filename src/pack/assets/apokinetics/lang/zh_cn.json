@@ -298,5 +298,19 @@
   "message.apokinetics.donation.hidden": "本世界已不再显示 Apokinetics 的捐助信息。",
   "message.apokinetics.donation.hide": "[ 不再显示 ]",
   "message.apokinetics.donation.hide_hover": "在本世界隐藏这条捐助信息",
-  "message.apokinetics.donation.link_hover": "打开 Apokinetics 的捐助页面"
+  "message.apokinetics.donation.link_hover": "打开 Apokinetics 的捐助页面",
+  "create.item_attributes.apokinetics.rotation_level": "旋转等级为 %s",
+  "create.item_attributes.apokinetics.rotation_level.inverted": "旋转等级不是 %s",
+  "create.item_attributes.apokinetics.rotation_level_at_least": "旋转等级至少为 %s",
+  "create.item_attributes.apokinetics.rotation_level_at_least.inverted": "旋转等级低于 %s",
+  "gui.apokinetics.factory_locator.hue": "色相／饱和度",
+  "gui.apokinetics.factory_locator.signal": "信号",
+  "gui.apokinetics.factory_locator.presets": "预设",
+  "tooltip.apokinetics.wrench.passive": "执行普通 Create 扳手的全部操作。",
+  "tooltip.apokinetics.wrench.toggle": "潜行右击空气切换模式。",
+  "tooltip.apokinetics.wrench.mode": "模式：%s",
+  "tooltip.apokinetics.wrench.mode.active": "主动",
+  "tooltip.apokinetics.wrench.mode.passive": "被动",
+  "message.apokinetics.wrench.mode": "神化动力扳手：%s",
+  "message.apokinetics.socket_upgrade_full": "升级这台机器之前，先取下一些宝石。"
 }

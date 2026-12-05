@@ -678,5 +678,17 @@
   "jei.config.client.ingredientList.compactInventoryEffects": "必要时压缩状态效果显示",
   "jei.config.client.ingredientList.compactInventoryEffects.description": "完整的状态效果栏会与 JEI 重叠时，改用紧凑的状态效果图标。关闭后由 JEI 绕开完整的状态效果栏。",
   "jei.config.client.ingredientList.compactInventoryEffects.value.true.description": "只在与 JEI 重叠时压缩状态效果。",
-  "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": "由 Minecraft 决定状态效果栏的大小。"
+  "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": "由 Minecraft 决定状态效果栏的大小。",
+  "jei.tooltip.config.open.quick": "点击打开 JEI 快捷配置菜单。",
+  "jei.tooltip.config.open.full": "再次点击打开配置界面。",
+  "jei.tooltip.config.open.full.direct": "点击打开配置界面。",
+  "jei.config.client.quickMenu": "JEI 快捷菜单",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "配方书签预览",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "选择配方书签上何时显示配方预览与额外详情。“按住 Shift 时显示”使用设定的书签详情键。",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "禁用",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "配方书签上不显示配方预览。",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "按住 Shift 时显示",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "按住书签详情键（默认为 Shift）时，显示配方预览与额外详情。",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "始终显示",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "无需按键即显示配方预览与额外详情。"
 }

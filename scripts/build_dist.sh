@@ -59,13 +59,16 @@ BOOKS=$(find "$COMMON/resourcepacks/ATMons汉化包/assets" \
 # build/common 是**版本中立**的公共出货树，一次生成、各版本共用；它的内容由生成时
 # 那一个 ATM_PACK_ROOT 决定，所以基线取正在构建的第一个整合包版本的那一份。
 # （这一段跑在 build_one() 之前，$MC 那时还不存在，只能自己从 MC_VERSIONS 取。）
+# 实测数先打出来再比：基线缺项或记错时，这一行就是该填进去的真值。
+echo "生成物实测：books=${BOOKS:-0} banners=${BANNERS:-0} buttons=${BUTTONS:-0}"
 BASE_MC="${MC_VERSIONS%% *}"
 BASE_FILE="versions/${BASE_MC}/generated_baseline.txt"
 [ -f "$BASE_FILE" ] || { echo "❌ 缺 $BASE_FILE —— 取不到生成物基线，判不了就不许放行"; exit 1; }
 baseline() {
   local v
   v=$(sed -n "s/^[[:space:]]*$1[[:space:]]*=[[:space:]]*\([0-9][0-9]*\).*/\1/p" "$BASE_FILE" | head -1)
-  [ -n "$v" ] || { echo "❌ $BASE_FILE 里没有 $1 这一项"; exit 1; }
+  # 走 stderr：这个函数在 $(...) 里调，写 stdout 的报错会被吞进变量
+  [ -n "$v" ] || { echo "❌ $BASE_FILE 里没有 $1 这一项" >&2; exit 1; }
   echo "$v"
 }
 BOOKS_MIN=$(baseline books)

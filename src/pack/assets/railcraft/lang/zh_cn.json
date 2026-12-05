@@ -1160,5 +1160,9 @@
   "tips.railcraft.tag_filter.prototype": "物品：",
   "tips.railcraft.tag_filter.tag": "标签：",
   "tips.railcraft.track_kit.already_applied": "轨道套件已应用",
-  "tips.railcraft.wire": "在方块之间传输电荷"
+  "tips.railcraft.wire": "在方块之间传输电荷",
+  "entity.railcraft.bed_minecart": "床矿车",
+  "item.railcraft.bed_minecart": "床矿车",
+  "key.railcraft.bed_minecart.sleep": "在床矿车里睡觉",
+  "tips.railcraft.bed_minecart.keys": "按 %s 下车，按 %s 睡觉"
 }

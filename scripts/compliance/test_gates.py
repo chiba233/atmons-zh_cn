@@ -1043,7 +1043,8 @@ def _up_fixture(tmp, official, edits, reg=None, name='9.9', vedits=None, vsrc='d
         json.dumps({'src': 'demo.txt', 'edits': edits}, ensure_ascii=False),
         encoding='utf-8')
     (r / 'pack').mkdir(exist_ok=True)
-    (r / 'pack' / 'demo.txt').write_text(official, encoding='utf-8')
+    if official is not None:          # None = 这一版官方包里没有这个文件
+        (r / 'pack' / 'demo.txt').write_text(official, encoding='utf-8')
     if reg is not None:
         v = r / 'versions' / name
         v.mkdir(parents=True, exist_ok=True)
@@ -1142,6 +1143,40 @@ def _m49(tmp, tree):
 def _m50(tmp, tree):
     r = _up_fixture(tmp, '原文\n', _UP_EDIT, None,
                     vedits=[{'find': ['原文\n'], 'replace': ['x\n']}], vsrc='别的.txt')
+    rc, out = _up_run(r)
+    return rc != 0 and '永远不会被套用' in out
+
+
+# 整个文件在某一版不存在：上游把它挪走或删了，别的版本还要用这份映射。只有整份登记
+# 才放行，所以四件事都要撞：没登记红、只登记几处红、整份登记绿且不出货这个文件、
+# 整份登记了却还有该版专属映射指向它红（那份映射永远轮不到执行）。
+_UP_TWO = [{'find': ['甲\n'], 'replace': ['一\n']}, {'find': ['乙\n'], 'replace': ['二\n']}]
+
+
+@missing_case('这一版没有这个官方文件、又没登记 → 必须红')
+def _m50a(tmp, tree):
+    rc, out = _up_run(_up_fixture(tmp, None, _UP_EDIT))
+    return rc != 0 and '没有这个官方文件' in out
+
+
+@missing_case('这一版没有这个官方文件、整份登记过了 → 绿，且不出货这个文件')
+def _m50b(tmp, tree):
+    r = _up_fixture(tmp, None, _UP_EDIT, _UP_WHY)
+    rc, out = _up_run(r)
+    return rc == 0 and '整份不存在' in out and not (r / 'out' / 'demo.txt').exists()
+
+
+@missing_case('这一版没有这个官方文件、只登记了其中几处 → 必须红（那是原文改了，不是文件没了）')
+def _m50c(tmp, tree):
+    reg = {'edits': {'demo.txt': {'which': [1], 'why': '只登记一处'}}}
+    rc, out = _up_run(_up_fixture(tmp, None, _UP_TWO, reg))
+    return rc != 0 and '没有这个官方文件' in out
+
+
+@missing_case('整份登记了、该版专属映射却还指向这个文件 → 必须红（它永远不会被套用）')
+def _m50d(tmp, tree):
+    r = _up_fixture(tmp, None, _UP_EDIT, _UP_WHY,
+                    vedits=[{'find': ['原文\n'], 'replace': ['x\n']}])
     rc, out = _up_run(r)
     return rc != 0 and '永远不会被套用' in out
 

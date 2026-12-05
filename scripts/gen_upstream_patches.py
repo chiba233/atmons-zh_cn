@@ -28,6 +28,11 @@
 它同样 fail-closed——找不到原文退出；改的文件在 `src/upstream/` 下没有对应映射也退出
 （那种映射永远轮不到执行，而写的人以为它生效了）。
 
+上游在某一版把**整个文件**挪走或删掉、别的版本还在用这份映射的（2.2.1 把
+kubejs/assets/compactmachines/ 挪成了 compact_machines/），把这份映射在该版**整份**
+登记（which 覆盖全部改动），这一版就允许没有这个文件。只登记了几处的照旧红：那是
+「原文改了」，不是「文件没了」。新路径另写一份映射，在没有它的版本里同样整份登记。
+
 用法:
     python3 scripts/gen_upstream_patches.py <整合包根目录> <输出目录> <整合包版本>
     # 整合包根目录 = 解出来的 overrides/，或装好的实例目录
@@ -133,14 +138,24 @@ def main(pack_root, out_dir, version):
                      % (vp.relative_to(ROOT), vdocs[d['src']][0], d['src']))
         vdocs[d['src']] = (vp.relative_to(ROOT), d)
     total = skipped = vtotal = 0
+    absent = []
     for mp, doc in zip(maps, docs):
         rel = doc['src']
         official = pack_root / rel
+        skip = skips.get(rel, frozenset())
         if not official.is_file():
+            # 整份登记过的（which 覆盖全部改动）才放行：上游在这一版把文件挪走或删了，
+            # 别的版本还要用这份映射。只登记了几处的照旧红。该版专属映射若指向这个文件，
+            # 会留在 vdocs 里，到下面按「永远不会被套用」红。
+            if skip and skip == set(range(1, len(doc['edits']) + 1)):
+                absent.append(rel)
+                skipped += len(skip)
+                continue
             sys.exit('❌ 目标版本里没有这个官方文件：%s\n'
                      '   （整合包根目录: %s）\n'
-                     '   上游删掉了它的话，把 %s 一起删掉。' % (rel, pack_root, mp.relative_to(ROOT)))
-        skip = skips.get(rel, frozenset())
+                     '   上游在这一版挪走或删了它、别的版本还要用的话，在 versions/<版本>/unpatchable.json\n'
+                     '   把它整份登记（"which": "all"）并写明 why。所有版本都没有了，才把 %s 一起删掉。'
+                     % (rel, pack_root, mp.relative_to(ROOT)))
         # 行尾先归一成 LF 再匹配：整合包不同版本的 overrides 行尾不一样（2.0.4 是 LF，
         # 2.0.6 里 599 个文本文件是 CRLF），而映射里的 find 一律按 LF 写。不归一的话
         # 同一段一字未改的原文会因为多一个 \r 而判成「套不上」。判据不变，仍是逐行逐字相等。
@@ -171,6 +186,8 @@ def main(pack_root, out_dir, version):
         # 只有翻日志才看得见的事，跟静默跳过没区别。
         print('  按 versions/%s/unpatchable.json 不出货 %d 处（上游在这一版删了或重写了原文）：%s'
               % (version, skipped, '、'.join(sorted(skips))))
+    if absent:
+        print('  其中 %d 个文件在这一版整份不存在：%s' % (len(absent), '、'.join(sorted(absent))))
 
 
 if __name__ == '__main__':

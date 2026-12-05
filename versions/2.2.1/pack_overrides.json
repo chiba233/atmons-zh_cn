@@ -406,14 +406,6 @@
     "value": "显示悬停原料的配方",
     "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Recipe」改成「Show Recipe for Hovered Ingredient」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
-   "key.jei.cheatItemStack2": {
-    "value": "作弊获得1组物品（备用）",
-    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Cheat 1 Stack」改成「Cheat One Stack (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
-   },
-   "key.jei.cheatOneItem2": {
-    "value": "作弊获得1个物品（备用）",
-    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Cheat 1 Item」改成「Cheat One Item (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
-   },
    "jei.tooltip.bookmarks.tooltips.usage": {
     "value": "[按住“%s”查看配方细节]",
     "why": "2.2.1 的 JEI 19.76.1 与 1.3.0 的 19.53.0 英文逐字相同，仍是「按住」。1.2.0 的 JEI 是按一下。"

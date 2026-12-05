@@ -31,6 +31,14 @@
    "gui.integratedterminals.terminal_storage.crafting.filter.type.all": {
     "value": "§o两者都显示：可合成的排在后面",
     "why": "同上，英文仍是 §oBoth: craftable last。"
+   },
+   "gui.integratedterminals.craftingplan.status.invalid_inputs": {
+    "value": "原料未被接受",
+    "why": "2.2.1 的 integratedterminals-1.21.1-neoforge-1.11.3 把英文从「Recipe Not Allowed」改成「Inputs Not Accepted」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "gui.integratedterminals.craftingplan.status.invalid_inputs.desc": {
+    "value": "合成目标拒收了原料，稍后会重试",
+    "why": "2.2.1 的 integratedterminals-1.21.1-neoforge-1.11.3 把英文从「Recipe inputs could not be inserted into the crafting target」改成「The crafting target refused the inputs, will retry later」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    }
   },
   "jei": {
@@ -47,6 +55,62 @@
    "gui.moonlight.config.discover_title": {
     "value": "发现模组",
     "why": "2.2.1 的 moonlight 3.8.5 与 1.3.0 的 3.6.3 英文逐字相同，仍是 Discover Mods。1.2.0 仍是旧标题。"
+   }
+  },
+  "apotheosis": {
+   "text.apotheosis.touched_by_malice": {
+    "value": "受恶意侵蚀（x%s）",
+    "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把英文从「Touched by Malice」改成「Touched by Malice (x%s)」。这份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "fancymenu": {
+   "fancymenu.decoration_overlays.leaves.color_end.desc": {
+    "value": "自定义范围的结束颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「The second leaf color, as HEX color, starting with #.」改成「The end color of the Custom Range, as HEX color, starting with #.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_start.desc": {
+    "value": "自定义范围的起始颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「The first leaf color, as HEX color, starting with #.」改成「The start color of the Custom Range, as HEX color, starting with #.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.rain.puddles.desc": {
+    "value": "界面元素和屏幕底部是否会覆上一层薄薄的水膜，雨滴落下的地方会泛起涟漪。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「If puddles should appear when raindrops hit surfaces.」改成「If elements and the bottom of the screen should get a thin wet film that ripples where raindrops hit it.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.editor.shortcuts.cut": {
+    "value": "Ctrl + X",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Ctrl + U」改成「Ctrl + X」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.placeholders.error.text_too_long": {
+    "value": "§c§l错误：§r这段文本太长，无法替换其中的占位符！最多只能有 %s 个字符。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「§c§lERROR: §rText too long to parse plac…」改成「§c§lERROR: §rThis text is too long to re…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "integratedcrafting": {
+   "info_book.integratedcrafting.crafting_interface.crafting.text3": {
+    "value": "不过，&l合成接口&r &l不会&r从已绑定的机器中导入合成结果。玩家需要自行确保合成结果最终会回到网络中。合成台是个例外，使用它进行合成时只需要一个 &l合成接口&r。只有当预期输出被&l插入&r存储网络时，&l合成接口&r 才会把合成任务标记为完成。这可以通过两种方式实现：在机器上放置一个启用的 &l集成管道导入器&r，或者让机器自动将产物输出到 &l合成接口&r 中。产物若是走别的路径进了相连的存储——比如别的模组的管道或漏斗直接写进箱子或抽屉——就&l不会&r被识别到，即使终端里已经看得见产物，合成任务也会一直等下去。任何被插入到 &l合成接口&r 中的内容（物品、流体、能量）都会被插入到该已配置频道的存储网络中。",
+    "why": "2.2.1 的 integratedcrafting-1.21.1-neoforge-1.8.2 把英文从「A &lCrafting Interface&r will however &l…」改成「A &lCrafting Interface&r will however &l…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "logisticsnetworks": {
+   "gui.logisticsnetworks.computer.lnet_invalid_file": {
+    "value": "无效的 .lnet：%s",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "gui.logisticsnetworks.node.filter.unfilterable": {
+    "value": "能量和魔源无法过滤",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「This channel type can't be filtered」改成「Energy and Source can't be filtered」，点明是能量与魔源。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "lootr": {
+   "lootr.commands.summon": {
+    "value": "已使用战利品表 %3$s 于 %2$s 处生成出了 Lootr 的%1$s。",
+    "why": "2.2.1 的 lootr-neoforge-1.21.1-1.11.38.127 把英文从「Summoned a Lootr Cart at %s using the loot table %s.」改成「Summoned a Lootr %s at %s using the loot table %s.」。这份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "rftoolsutility": {
+   "message.rftoolsutility.redstone_receiver.gold": {
+    "value": "右击红石信号发信器或其他红石信号接收器进行链接",
+    "why": "2.2.1 的 rftoolsutility-1.21-7.0.15 把英文从「Right click on a Matter Transmitter or o…」改成「Right click on a Redstone Transmitter or…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    }
   }
  },

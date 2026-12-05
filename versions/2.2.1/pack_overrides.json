@@ -1,0 +1,680 @@
+{
+ "_": "该版专属的资源包译文。资源包译文按命名空间+键索引、版本中立，这里是唯一的例外口子；每条必须写 why。见 scripts/gen_pack_overrides.py。",
+ "lang": {
+  "ftbteams": {
+   "ftbteams.party_api_only": {
+    "value": "在这个整合包中，你不能直接创建玩家团队！\n%s",
+    "why": "2.2.1 的 ftb-teams 2101.1.12 与 1.3.0 的 2101.1.11 英文逐字相同，仍是「…directly!\\n%s」，多一个参数。理由同 1.3.0：公共树那份不能带 %s，1.2.0 的调用方不传参，带了会抛 TranslatableFormatException。"
+   }
+  },
+  "eternal_starlight": {
+   "book.eternal_starlight.nocturnal_millet": {
+    "value": "乌黍是一种生于星光维度的作物，其种子隐于以太河畔的石英硫块中。\n乌黍种子可播种在泥土、耕地或蒙尘砂砾之上。待茎秆长成，其顶端便会自然抽穗。\n待到穗粒饱满成熟，与其交互或将其破坏即可获得乌黍。采收后茎秆仍会保留，但亦有小概率就此枯萎，枯萎的乌黍会持续破坏周遭其它种类的作物。若茎秆失去生机，施以骨粉即可使其复苏。\n若将乌黍植于蒙尘砂砾，并在茎秆上施用骨粉，整株作物将陷入遗忘态。处于此状态的穗不再产出寻常乌黍，而是凝结为遗忘乌黍。遗忘态的植株会夺取周遭其它种类的作物的生命力以加速自身成熟。",
+    "why": "2.2.1 的 eternalstarlight 0.9.1 只把段落间的字面量 \\n 换成了真换行，正文与 1.3.0 的 0.9.0 逐字相同，仍是「交互或破坏均可收获」的新行为。1.2.0 仍是旧行为，公共树那份照旧。"
+   },
+   "book.eternal_starlight.seeking_eye": {
+    "value": "一个可以定位结构和群系的魔法之眼。\n使用它可以打开星图，选择目标后其会悬浮于你身侧并指向目标所在方向。\n与其交互可将其收回，但也有一定概率使其破碎。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「A magical eye that can be used to loca…」改成「A magical eye capable of locating stru…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.orb_of_prophecy": {
+    "value": "知晓一切的神秘球体。\n可在传送门框架上使用以开启通往星光维度的传送门。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「A mysterious orb that knows all. It ca…」改成「A mysterious orb that knows all. It ca…」，模组自带中文随之更新，这里沿用它。「星光之境」按模组自带中文里的多数写法统一为「星光维度」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.thirst_walker": {
+    "value": "晶化沙漠中一种奇怪的类人生物。有人说它们是被不死诅咒复活的古代干尸，也有人说它们是某种与水晶共生的末影人。但无论它们曾经是什么，如今都只是一群在无尽饥饿中徘徊的怪物。这些生物喜欢尾随冒险者，趁其不备从他们身上啃下一块肉来，得手后便立即逃跑。它们的牙齿具有特殊的特性，即便脱落也仍保持着某种活性，可以用来制作采矿机和各种武器。如果你能在它们啃咬时用盾牌挡下攻击，就能让它们的牙齿脱落。不过，对于有一定实力的冒险者而言，直接猎杀它们或许是一种更高效的采集方式。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「They are the last descendants of ancie…」改成「A strange humanoid that roams the Crys…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.stranghoul": {
+    "value": "这些诡异的类人生物似乎是在那场灾难之后才开始出没的，没有人知道它们从何而来。不知为何，它们尤其害怕银制武器。\n虽然它们的习性颇具野性，但它们仍具备相当程度的智慧，拥有初级的文明。因此，与其与之为敌，使用瘴紫石与它们进行交易，或用辛辣炖肉雇佣它们为你战斗，显然是更为合理的选择。\n它们瘦弱的身躯使它们更倾向于食腐，对健康的冒险者不感兴趣，但它们在选择食物时也不会拒绝濒死之人。在健康状态堪忧的情况下于食尸鬼附近闲逛是尤为危险的举动，它们很可能无法抑制野蛮的冲动，将你撕成碎片。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「These bizarre humanoid creatures seem …」改成「These bizarre humanoid creatures seem …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.shimmer_lacewing": {
+    "value": "在微光之河、黑暗沼泽和曜阳浮岛附近飞舞的昆虫，拥有四对蓝色、紫色或橙色的发光翅膀。它们的存在既毫无威胁，也毫无用处。在星光文明尚且存在之时，这是孩子们所热爱的小生物。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「An insect that flits around shimmer ri…」改成「An insect fluttering near the Shimmer …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.twilight_gaze": {
+    "value": "暮眼鱼因紫色发光的眼睛而闻名。在它们的产地深渊，这双眼睛可以帮助它们在漆黑的环境中看清周围。它们喜爱深渊的环境，如果离深渊太远，便会试图回到深渊里去。这种鱼不会主动攻击人，但如果你伤害了它们，暮眼鱼们会毫不犹豫地群起而攻之。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「Twilight Gaze are known for their glow…」改成「Twilight Gaze are famed for their glow…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.starlight_golem": {
+    "value": "星光人制造的机械造物，为抵御先知预言中毁灭全族的灾难而生，曾经拥有厚重的装甲和无与伦比的力量。但灾厄降临之时，傀儡们陷入迷乱，星光人惊恐地发现，是他们亲手造出了预言中毁灭一切的巨兽。\n时至今日，那支曾摧毁一切的傀儡大军早已消散于历史的风尘，只有当初铸造这些巨兽的傀儡锻造厂中，仍残留着一些半成品。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「Mechanical creations built by the anci…」改成「Mechanical creations built by the Star…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.starlight_golem.defense": {
+    "value": "星光傀儡的护盾牢不可破，但这些机械造物远非无敌。它们必须在过热时停下来充能，此时只需关闭其附近的能源方块，护盾便会失效。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「Under normal circumstances, its armor …」改成「The Starlight Golem's shield is unbrea…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.freeze": {
+    "value": "被星光文明以机械改造的元素生物。构成其身躯的负温试管中压缩封存着大量冰元素能量，仅仅是靠近它们就足以造成冻伤，它们的攻击更是能将大片岩浆凝结为黑曜石。它们在傀儡锻造厂中被大量生产，用作守卫和冷却单元。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「In ancient times, they had been the em…」改成「Elemental beings mechanically modified…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.permafrost": {
+    "value": "在星光人成功将冷冻人改造为冷却单元后，他们很快意识到这种生物体内蕴藏的魔力远超预期。通过对多个冷冻人进行融合与强化，他们创造出了永冻这种终极冷却单元。\n作为冷冻人的完美升级，永冻继承了冷冻人的本能，却拥有对冰霜更强的掌控力：它不仅能喷吐出足以冻结地面的寒冰唾液，还能向四面八方甩出大量负温试管。\n即便文明已成尘埃，它依然在废墟中机械地执行着冷却一切的终极指令。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「Following the Starlighters' successful…」改成「After the Starlighters successfully co…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.lunar_monstrosity": {
+    "value": "此为星光人改造月藤花而成的邪恶产物，拥有束缚灵魂的能力与无穷无尽的饥渴。在此后的百年间，它所在的迷宫成为了历代统治者处置罪犯与政敌的刑场。数不尽的囚犯被丢入这片被诅咒的花园：他们的肉体沦为巨物的养料，灵魂则被困在迷宫之中，成为月藤巨物的爪牙，以及统治者驱动机械、施展魔法的能量之源。\n无论生者还是死者，这座迷宫都没有可以离开的路。\n除非你能终结这一切。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「A plant infused with the power of the …」改成「A wicked creation forged by the Starli…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.lunar_monstrosity.defense": {
+    "value": "月藤巨物拥有极其坚韧的表皮，除非用火焰灼烧其外壳，否则大部分武器都难以造成有效伤害。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「Normally, its resilient epidermis sign…」改成「The Lunar Monstrosity is covered in an…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "book.eternal_starlight.tangled": {
+    "value": "被月藤束缚在诅咒花园中的囚犯灵魂，在死亡后被同化为月藤广袤根系的一部分。如今，它们仍然成群结队地在迷宫中游荡，拖着它们由植物形成的新躯体，随时准备用带毒的利爪撕碎入侵者。\n诅咒花园中的藤骸数量众多，提前准备好能够大范围攻击的武器，对探索迷宫十分必要。",
+    "why": "2.2.1 的 eternalstarlight-0.9.1+1.21.1+neoforge 把英文从「They are the remains of criminals impr…」改成「The souls of prisoners bound by the Lu…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "artifacts": {
+   "artifacts.config.client.useModdedMimicTextures.description": {
+    "value": "宝箱怪是否使用Quark提供的箱子纹理",
+    "why": "2.2.1 的 artifacts 13.2.5 与 1.3.0 的 13.2.3 英文逐字相同，只提 Quark。1.2.0 的 13.2.1 仍支持 Lootr，公共树那份照旧写两个。"
+   }
+  },
+  "integratedterminals": {
+   "gui.integratedterminals.terminal_storage.crafting.filter": {
+    "value": "合成过滤与排序",
+    "why": "2.2.1 的 integratedterminals 1.11.3 与 1.3.0 的 1.9.0 英文逐字相同，仍是 Crafting filter and order。1.2.0 没有排序。"
+   },
+   "gui.integratedterminals.terminal_storage.crafting.filter.info": {
+    "value": "按已存储或可合成的材料筛选与排序",
+    "why": "同上，英文仍是 Filter and order by…。"
+   },
+   "gui.integratedterminals.terminal_storage.crafting.filter.type.all": {
+    "value": "§o两者都显示：可合成的排在后面",
+    "why": "同上，英文仍是 §oBoth: craftable last。"
+   },
+   "gui.integratedterminals.craftingplan.status.invalid_inputs": {
+    "value": "原料未被接受",
+    "why": "2.2.1 的 integratedterminals-1.21.1-neoforge-1.11.3 把英文从「Recipe Not Allowed」改成「Inputs Not Accepted」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "gui.integratedterminals.craftingplan.status.invalid_inputs.desc": {
+    "value": "合成目标拒收了原料，稍后会重试",
+    "why": "2.2.1 的 integratedterminals-1.21.1-neoforge-1.11.3 把英文从「Recipe inputs could not be inserted into the crafting target」改成「The crafting target refused the inputs, will retry later」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "jei": {
+   "jei.config.colors.colors.searchColors.description": {
+    "value": "选择开启颜色搜索时JEI能匹配的颜色名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Color values to search for.」改成「Choose the color names JEI can match when color search is enabled.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.colors.colors.searchColors": {
+    "value": "可搜索的颜色名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Colors」改成「Color Names for Search」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.colors.colors.description": {
+    "value": "颜色名称搜索的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to searching for colors of items in JEI」改成「Options for color-name search.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.logSuffixTreeStats.description": {
+    "value": "把搜索性能信息写入日志。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Log information about the suffix trees used for searching, to help debug JEI.」改成「Write search performance information to the log.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.logSuffixTreeStats": {
+    "value": "记录搜索统计信息",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Log Search Tree Statistics」改成「Log Search Statistics」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.debugInputs.description": {
+    "value": "显示额外的输入调试工具。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable Debug Inputs mode」改成「Show extra input debugging tools.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.debugGuis.description": {
+    "value": "显示额外的界面调试工具。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable Debug GUIs mode」改成「Show extra GUI debugging tools.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.description": {
+    "value": "用于测试和调试JEI的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options to help developers debug issues in JEI」改成「Options for testing and debugging JEI.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.modNameFormat.description": {
+    "value": "选择模组名称在物品提示框中的显示样式。去掉所有样式即可隐藏模组名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Formatting for the mod names in tooltips for JEI GUIs. Leave blank to disable.」改成「Choose how mod names appear in item tooltips. Remove all styles to hide mod names.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.modNameFormat": {
+    "value": "模组名称提示框样式",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Mod Name Format」改成「Mod Name Tooltip Style」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.description": {
+    "value": "在物品提示框中显示模组名称的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to displaying Mod Names」改成「Options for showing mod names in item tooltips.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxColumns.description": {
+    "value": "限制书签列表一次最多显示多少列。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of columns shown.」改成「Limit how many bookmark columns can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxColumns": {
+    "value": "书签列表最大列数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Columns」改成「Maximum Bookmark List Columns」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxRows.description": {
+    "value": "限制书签列表一次最多显示多少行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of rows shown.」改成「Limit how many bookmark rows can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxRows": {
+    "value": "书签列表最大行数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Rows」改成「Maximum Bookmark List Rows」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.description": {
+    "value": "已保存书签与屏幕左侧书签列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to the Bookmark List (the list of bookmarked ingredients on the left side of the screen)」改成「Options for saved bookmarks and the bookmark list shown on the left side of the screen.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxColumns.description": {
+    "value": "限制原料列表一次最多显示多少列。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of columns shown.」改成「Limit how many ingredient columns can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxColumns": {
+    "value": "原料列表最大列数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Columns」改成「Maximum Ingredient List Columns」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxRows.description": {
+    "value": "限制原料列表一次最多显示多少行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of rows shown.」改成「Limit how many ingredient rows can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxRows": {
+    "value": "原料列表最大行数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Rows」改成「Maximum Ingredient List Rows」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.description": {
+    "value": "屏幕右侧原料列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to the Ingredient List (the list of ingredients on the right side of the screen)」改成「Options for the ingredient list shown on the right side of the screen.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchIngredientAliases.description": {
+    "value": "让原料搜索也能匹配由模组和插件添加的其他名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search ingredient aliases (alternative names) that are added by plugins, in addition to ingredient names.」改成「Let ingredient search match extra names added by mods and plugins.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchIngredientAliases": {
+    "value": "搜索原料的其他名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Ingredient Aliases」改成「Search Extra Ingredient Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchShortModNames.description": {
+    "value": "让模组名称搜索匹配模组名称中各单词的首字母。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search by the shorthand first letters of a mod's name.」改成「Let mod-name search match the first letters of each word in a mod name.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchShortModNames": {
+    "value": "搜索模组名称首字母",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Short Mod Names」改成「Search Mod Name Initials」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModAliases.description": {
+    "value": "让模组名称搜索也能匹配由模组和插件添加的其他名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mod aliases (alternative names) that are added by plugins, in addition to mod names.」改成「Let mod-name search match extra names added by mods and plugins.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModAliases": {
+    "value": "搜索模组的其他名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Mod Aliases」改成「Search Extra Mod Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModIds.description": {
+    "value": "让模组名称搜索也能匹配模组ID，例如minecraft。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mod IDs in addition to mod names.」改成「Let mod-name search also match mod IDs, like minecraft.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchAdvancedTooltips.description": {
+    "value": "同时搜索按F3+H开启Minecraft高级提示框后显示的额外文本。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search in advanced tooltips (visible with F3 + H).」改成「Include the extra tooltip text shown when Minecraft advanced tooltips are enabled with F3 + H.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchAdvancedTooltips": {
+    "value": "搜索高级提示框文本",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Advanced Tooltips」改成「Search Advanced Tooltip Text」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.creativeTabSearchMode.description": {
+    "value": "按原料所在的创造标签页搜索。前缀：%",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for creative mode tab names (prefix: %).」改成「Search by the creative inventory tab that contains an ingredient. Prefix: %」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.creativeTabSearchMode": {
+    "value": "搜索创造标签页",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「%Creative Tab Search Mode」改成「Search Creative Inventory Tabs」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.resourceLocationSearchMode.description": {
+    "value": "搜索原料ID，例如minecraft:stone。前缀：&",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for identifiers (prefix: &).」改成「Search ingredient IDs like minecraft:stone. Prefix: &」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.resourceLocationSearchMode": {
+    "value": "搜索原料ID",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「&Identifier Search Mode」改成「Search Ingredient IDs」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.colorSearchMode.description": {
+    "value": "按原料的主色搜索。前缀：^",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for colors (prefix: ^).」改成「Search ingredients by their main color. Prefix: ^」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.colorSearchMode": {
+    "value": "搜索颜色名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「^Color Search Mode」改成「Search Color Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tooltipSearchMode.description": {
+    "value": "搜索原料提示框中显示的文字。前缀：$",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for tooltips (prefix: $).」改成「Search words shown in ingredient tooltips. Prefix: $」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tooltipSearchMode": {
+    "value": "搜索提示框文本",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「$Tooltip Search Mode」改成「Search Tooltip Text」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tagSearchMode.description": {
+    "value": "搜索把相关原料归为一组的标签，例如原木或锭。前缀：#",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for tags (prefix: #).」改成「Search tags that group related ingredients, such as logs or ingots. Prefix: #」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tagSearchMode": {
+    "value": "搜索原料标签",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「#Tag Search Mode」改成「Search Ingredient Tags」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.modNameSearchMode.description": {
+    "value": "按添加该原料的模组名称搜索。前缀：@",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for mod names (prefix: @).」改成「Search by the name of the mod that adds each ingredient. Prefix: @」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.modNameSearchMode": {
+    "value": "搜索模组名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「@Mod Name Search Mode」改成「Search Mod Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.description": {
+    "value": "JEI筛选原料列表时检查哪些内容的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to how JEI searches recipes.」改成「Options for what JEI checks when filtering the ingredient list.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.sorting.description": {
+    "value": "配方与原料排序的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to how JEI sorts recipes and ingredients.」改成「Options for ordering recipes and ingredients.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.catchRenderErrorsEnabled.description": {
+    "value": "原料绘制失败时显示错误占位图，而不是让游戏崩溃。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Catch render errors from modded ingredients and attempt to recover from them instead of crashing.」改成「Show an error placeholder when an ingredient fails to draw, instead of crashing the game.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.catchRenderErrorsEnabled": {
+    "value": "防止原料渲染导致崩溃",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Catch Render Errors」改成「Prevent Ingredient Render Crashes」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.description": {
+    "value": "用于排查问题和处理特殊情况的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Advanced config options to change the way JEI functions.」改成「Options for troubleshooting and unusual cases.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.performance.description": {
+    "value": "以速度换取更低内存占用的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to performance optimizations in JEI.」改成「Options that trade speed for lower memory use.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.smoothScrollRate.description": {
+    "value": "启用平滑滚动时，鼠标滚轮每滚一格JEI滚动的距离。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Scroll rate for scrolling the mouse wheel in smooth-scrolling scroll boxes. Measured in pixels.」改成「How far JEI scrolls for each mouse-wheel step when smooth scrolling is enabled.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.smoothScrollRate": {
+    "value": "平滑滚动距离",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Smooth Scroll Rate」改成「Smooth Scroll Distance」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.dragDelayInMilliseconds.description": {
+    "value": "按住鼠标按键多久后，JEI才把这次操作视为拖拽。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Number of milliseconds before a long mouse click is considered dragging the mouse.」改成「How long a mouse button must be held before JEI treats the action as dragging.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.dragDelayInMilliseconds": {
+    "value": "鼠标拖拽起始延迟",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Drag Delay」改成「Mouse Drag Start Delay」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.description": {
+    "value": "键盘、鼠标与滚动的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Inputs in JEI.」改成「Keyboard, mouse, and scrolling options.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input": {
+    "value": "控制",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Input」改成「Controls」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookupHistory.description": {
+    "value": "最近用于查询配方与用途的原料列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options for showing a history of ingredient lookups in JEI」改成「Options for the list of ingredients recently used for recipe and use lookups.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookupHistory": {
+    "value": "历史",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup History」改成「History」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupBlockTagsEnabled.description": {
+    "value": "查找方块物品的配方时，同时列出使用对应方块标签的配方。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「When searching for item tags, also include tags for the default blocks contained in the items.」改成「When looking up recipes for a block item, also include recipes that use matching block tags.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupBlockTagsEnabled": {
+    "value": "查找对应的方块标签",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup ItemBlock Tags」改成「Look Up Matching Block Tags」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupFluidContentsEnabled.description": {
+    "value": "查找桶或其他流体容器的配方时，同时列出其中所装流体的配方。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「When looking up recipes with items that contain fluids, also look up recipes for the fluids.」改成「When looking up recipes for a bucket or other fluid container, also include recipes for the fluid inside.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupFluidContentsEnabled": {
+    "value": "查找物品内的流体",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup Fluid Contents」改成「Look Up Fluids Inside Items」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.description": {
+    "value": "选择JEI查找时纳入哪些相关配方与用途的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to looking up uses and recipes for ingredients in JEI.」改成「Options for choosing which related recipes and uses JEI includes.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled.description": {
+    "value": "配方标签只接受一种原料时，隐藏提示框中标签内容那一行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Hide tag content in tooltips when there is only one ingredient in the tag.」改成「Hide the tag contents line when a recipe tag only accepts one ingredient.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.tagContentTooltipEnabled.description": {
+    "value": "配方接受某个标签下的任意原料时，在提示框中列出符合的原料。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show tag content in tooltips when browsing recipe ingredients.」改成「When a recipe accepts any ingredient from a tag, show the matching ingredients in the tooltip.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.showCreativeTabNamesEnabled.description": {
+    "value": "显示原料所在的创造标签页。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show creative tab names in ingredient tooltips.」改成「Show which creative inventory tab an ingredient appears in.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.description": {
+    "value": "提示框中额外信息的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Tooltips in JEI.」改成「Options for extra information shown in tooltips.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarks.description": {
+    "value": "把原料存入书签列表的相关选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Bookmarking ingredients and recipes.」改成「Options for saving ingredients to the bookmark list.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.showHiddenIngredients.description": {
+    "value": "显示通常不会出现在创造模式物品栏里的原料。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable showing ingredients that are not in the creative menu.」改成「Show ingredients that normally do not appear in the creative inventory.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.showHiddenIngredients": {
+    "value": "在JEI中显示隐藏的原料",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Hidden Ingredients」改成「Show Hidden Ingredients in JEI」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled.description": {
+    "value": "允许用JEI的快捷键把作弊获得的原料直接放进快捷栏槽位。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable cheating items into the hotbar by using Shift + numeric keys.」改成「Allow JEI hotkeys to place cheated ingredients directly into hotbar slots.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.giveMode.description": {
+    "value": "选择从JEI取出的作弊原料放到哪里。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Choose if JEI should give ingredients directly to the inventory or pick them up with the mouse.」改成「Choose where cheated ingredients go after they are taken from JEI.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.giveMode": {
+    "value": "作弊所得原料的去向",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Give Mode」改成「Cheated Ingredient Destination」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.description": {
+    "value": "作弊模式下从JEI给予原料的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Cheating.」改成「Options for giving ingredients from JEI in cheat mode.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.appearance.description": {
+    "value": "JEI布局与界面行为的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options to change the appearance of JEI.」改成「Options for JEI layout and screen behavior.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.appearance": {
+    "value": "界面",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Appearance」改成「Interface」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showUses2": {
+    "value": "显示悬停原料的用途（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Uses」改成「Show Uses for Hovered Ingredient (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showUses": {
+    "value": "显示悬停原料的用途",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Uses」改成「Show Uses for Hovered Ingredient」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showRecipe2": {
+    "value": "显示悬停原料的配方（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Recipe」改成「Show Recipe for Hovered Ingredient (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showRecipe": {
+    "value": "显示悬停原料的配方",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Recipe」改成「Show Recipe for Hovered Ingredient」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.tooltip.bookmarks.tooltips.usage": {
+    "value": "[按住“%s”查看配方细节]",
+    "why": "2.2.1 的 JEI 19.76.1 与 1.3.0 的 19.53.0 英文逐字相同，仍是「按住」。1.2.0 的 JEI 是按一下。"
+   },
+   "jei.tooltip.recipe.tag": {
+    "value": "%s 标签：",
+    "why": "同上，英文仍是 %s Tag:，参数在句首。1.2.0 仍是旧结构。"
+   }
+  },
+  "moonlight": {
+   "gui.moonlight.config.discover_title": {
+    "value": "发现模组",
+    "why": "2.2.1 的 moonlight 3.8.5 与 1.3.0 的 3.6.3 英文逐字相同，仍是 Discover Mods。1.2.0 仍是旧标题。"
+   }
+  },
+  "apotheosis": {
+   "book.apotheosis.landing": {
+    "value": "欢迎来到神化的世界。$(br2)神化属于 $(#8080FF)Apothic$() 系列模组，这本书把它们全写进来了。$(br2)只有装了对应的模组，相应章节才会出现。",
+    "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把手册首页从「按模块组织、禁用的模块被隐藏」改成「本书涵盖全部 Apothic 系列模组、装了对应模组才显示章节」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "text.apotheosis.touched_by_malice": {
+    "value": "受恶意侵蚀（x%s）",
+    "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把英文从「Touched by Malice」改成「Touched by Malice (x%s)」。这份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "item.apotheosis.sigil_of_malice.desc": {
+    "value": "过度充能一个词缀并重置另一个",
+    "why": "2.2.1 的 Apotheosis-1.21.1-8.9.0 把英文从「Applies Touch of Malice to an Affix Item」改成「Overcharges one Affix and resets another」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "fancymenu": {
+   "fancymenu.overlay.menu_bar.customization.settings.custom_window_title.tooltip": {
+    "value": "设置一个自定义窗口标题，用它来替换\n默认的“Minecraft 1.X.X”标题。\n\n支持占位符。占位符的值变化时，\n标题会自动更新。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 在英文末尾加了两行「Supports placeholders. The title updates automatically when their values change.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_end.desc": {
+    "value": "自定义范围的结束颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「The second leaf color, as HEX color, starting with #.」改成「The end color of the Custom Range, as HEX color, starting with #.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_start.desc": {
+    "value": "自定义范围的起始颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「The first leaf color, as HEX color, starting with #.」改成「The start color of the Custom Range, as HEX color, starting with #.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.rain.puddles.desc": {
+    "value": "界面元素和屏幕底部是否会覆上一层薄薄的水膜，雨滴落下的地方会泛起涟漪。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「If puddles should appear when raindrops hit surfaces.」改成「If elements and the bottom of the screen should get a thin wet film that ripples where raindrops hit it.」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.editor.shortcuts.cut": {
+    "value": "Ctrl + X",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Ctrl + U」改成「Ctrl + X」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.placeholders.error.text_too_long": {
+    "value": "§c§l错误：§r这段文本太长，无法替换其中的占位符！最多只能有 %s 个字符。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「§c§lERROR: §rText too long to parse plac…」改成「§c§lERROR: §rThis text is too long to re…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.actions.variables.set.desc": {
+    "value": "把文本内容存进变量里，以便在\n占位符、条件需求等地方使用。\n\n列表变量会保持为列表：像 [\"a\",\"b\"] 这样的 JSON 数组\n会成为它的条目，其他文本会成为唯一的条目，\n空文本会清空它。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Store text content in a variable to us…」改成「Store text content in a variable to us…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.confetti.particle_cap.desc": {
+    "value": "最多能同时留在地上的彩纸数量。\n超过之后，最早落下的会闪烁着消失。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Limits how many confetti particles can…」改成「How many landed pieces can lie around …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.fireflies.scale.desc": {
+    "value": "让萤火虫变大。数值会对齐到整数，让每个像素都保持干净的正方形。\n需要在 1.0 到 4.0 之间。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Scales firefly size. Needs to be a val…」改成「Makes the fireflies bigger. It snaps t…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.leaves.scale.desc": {
+    "value": "让树叶变大。数值会对齐到整数，让每个像素都保持干净的正方形。\n需要在 1.0 到 5.0 之间。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Scales leaves and wind animation. Need…」改成「Makes the leaves bigger. It snaps to w…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.rain.thunder.desc": {
+    "value": "是否偶尔劈下一道带分叉的闪电，并伴随柔和的闪光。\n\n§z警告：这会让屏幕闪烁！如果你对闪光敏感，请不要使用这个！",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「If rain should occasionally flash like…」改成「If lightning should strike now and the…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.string_lights.flicker_speed.desc": {
+    "value": "灯光程序运行的速度。设为 0 时灯光会保持不动。\n需要在 0.0 到 2.0 之间。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Controls how fast the bulbs flicker. N…」改成「How fast the light program runs. At 0 …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.decoration_overlays.string_lights.scale.desc": {
+    "value": "调整灯泡的大小和间距。大小会对齐到整数档位（1倍、2倍、3倍），让每个像素都保持干净的正方形。\n需要在 0.35 到 2.5 之间。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Scales bulb size and spacing. Needs to…」改成「Scales the size of the lights and the …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.listeners.on_variable_updated.desc": {
+    "value": "当 FancyMenu 变量被更新/设置时，这个监听器就会触发。\n\n它会为动作和条件提供以下变量：\n\n- §z$$var_name §r= 变量名\n- §z$$old_value §r= 旧变量值\n- §z$$new_value §r= 新变量值\n\n对于列表变量，两个值都是整个列表的 JSON 数组，\n例如 [\"a\",\"b\"]。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「This listener triggers whenever a Fanc…」改成「This listener triggers whenever a Fanc…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.placeholders.get_variable.desc": {
+    "value": "获取已存变量的文本内容。\n这只能用于 FancyMenu 保存的变量，\n对模组变量或原版变量无效。\n\n只要把“some_variable”替换成实际变量名就行。\n\n列表变量会以 JSON 数组的形式返回所有条目，例如 [\"apple\",\"banana\"]。想获取单个条目的话，可以用列表占位符，比如“获取列表条目”。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Gets the text content of a stored vari…」改成「Gets the text content of a stored vari…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.placeholders.negate_number.desc": {
+    "value": "把给定数字变成负数返回。\n如果给定数字本来就是负数或零，就原样返回。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Returns the negation of the given numb…」改成「Returns the given number as a negative…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.placeholders.video_background_paused_state.desc": {
+    "value": "按标识符返回 Video 菜单背景的暂停状态。\n如果背景已暂停，则返回 'true'，否则返回 'false'。\n\n要获取背景的标识符，右键编辑器背景，\n然后点“复制背景标识符”。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Returns the paused state of a Video me…」改成「Returns the paused state of a Video me…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.requirements.is_variable_value.desc": {
+    "value": "检查已存储变量的文本内容是否为 X。\n这只适用于通过 FancyMenu 存储的变量，\n对模组或原版变量无效。\n\n对于列表变量，会比较包含所有条目的 JSON 数组，例如 [\"apple\",\"banana\"]。想检查单个条目的话，请用“列表包含条目”。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Check if the text content of a stored …」改成「Check if the text content of a stored …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.requirements.screens.manage_screen.add_group.desc": {
+    "value": "添加一个新的需求组。\n\n需求组可以包含多个需求，\n基本上可以把它们\n合成一个大需求。\n\n需求组有两种模式。\n在§zAND §r模式下，所有需求都必须\n返回 TRUE（也就是“行，加载！”），\n但在§zOR §r模式下，只需要一个需求\n返回 TRUE。\n\n组里还可以再放其他组，\n这样就能组合出像 §z(A AND B) OR (C AND D)§r\n这样的逻辑。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Add a new requirement group.  Requirem…」改成「Add a new requirement group.  Requirem…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "fancymenu.requirements.screens.manage_screen.group_settings.edit_requirements.desc": {
+    "value": "管理所选组内的需求和组。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Manage the requirements inside the sel…」改成「Manage the requirements and groups ins…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "integratedcrafting": {
+   "info_book.integratedcrafting.crafting_interface.crafting.text3": {
+    "value": "不过，&l合成接口&r &l不会&r从已绑定的机器中导入合成结果。玩家需要自行确保合成结果最终会回到网络中。合成台是个例外，使用它进行合成时只需要一个 &l合成接口&r。只有当预期输出被&l插入&r存储网络时，&l合成接口&r 才会把合成任务标记为完成。这可以通过两种方式实现：在机器上放置一个启用的 &l集成管道导入器&r，或者让机器自动将产物输出到 &l合成接口&r 中。产物若是走别的路径进了相连的存储——比如别的模组的管道或漏斗直接写进箱子或抽屉——就&l不会&r被识别到，即使终端里已经看得见产物，合成任务也会一直等下去。任何被插入到 &l合成接口&r 中的内容（物品、流体、能量）都会被插入到该已配置频道的存储网络中。",
+    "why": "2.2.1 的 integratedcrafting-1.21.1-neoforge-1.8.2 把英文从「A &lCrafting Interface&r will however &l…」改成「A &lCrafting Interface&r will however &l…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "logisticsnetworks": {
+   "gui.logisticsnetworks.node.value.batch.energy": {
+    "value": "%s RF",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「%s RF/t」改成「%s RF」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "gui.logisticsnetworks.computer.lnet_invalid_file": {
+    "value": ".lnet 文件无效：%s",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.3.0 仍是旧英文，1.2.0 没有这个键，公共树那份照旧。"
+   },
+   "gui.logisticsnetworks.node.filter.unfilterable": {
+    "value": "能量和魔源无法过滤",
+    "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「This channel type can't be filtered」改成「Energy and Source can't be filtered」，点明是能量与魔源。1.3.0 仍是旧英文，1.2.0 没有这个键，公共树那份照旧。"
+   }
+  },
+  "lootr": {
+   "lootr.commands.summon": {
+    "value": "已使用战利品表 %3$s 于 %2$s 处生成出了 Lootr 的%1$s。",
+    "why": "2.2.1 的 lootr-neoforge-1.21.1-1.11.38.127 把英文从「Summoned a Lootr Cart at %s using the loot table %s.」改成「Summoned a Lootr %s at %s using the loot table %s.」。这份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "lootr.configuration.notification_delay": {
+    "value": "通知延迟",
+    "why": "2.2.1 的 lootr-neoforge-1.21.1-1.11.38.127 把英文从「Delay」改成「Notification Delay」，模组自带中文没有跟上（或改动了本包原有的措辞），按新英文改译。1.2.0、1.3.0 仍是旧英文。"
+   }
+  },
+  "rftoolsutility": {
+   "message.rftoolsutility.redstone_receiver.gold": {
+    "value": "右击红石信号发信器或其他红石信号接收器进行链接",
+    "why": "2.2.1 的 rftoolsutility-1.21-7.0.15 把英文从「Right click on a Matter Transmitter or o…」改成「Right click on a Redstone Transmitter or…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "justzoom": {
+   "justzoom.options.hide_arms_when_zooming": {
+    "value": "缩放时隐藏手部：%s",
+    "why": "2.2.1 的 justzoom_neoforge_3.1.0_MC_1.21.1 把英文从「Hide Arms: %s」改成「Hide Hand: %s」，模组自带中文没有跟上（或改动了本包原有的措辞），按新英文改译。1.2.0、1.3.0 仍是旧英文。"
+   },
+   "justzoom.options.hide_arms_when_zooming.desc": {
+    "value": "如果启用，缩放时玩家的手将不可见。",
+    "why": "2.2.1 的 justzoom_neoforge_3.1.0_MC_1.21.1 把英文从「If enabled, the player's arms will be …」改成「If enabled, the player's hand will be …」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "justzoom.options.reset_zoom_factor_when_stop_zooming": {
+    "value": "缩放结束时重置：%s",
+    "why": "2.2.1 的 justzoom_neoforge_3.1.0_MC_1.21.1 把英文从「Reset Zoom Factor: %s」改成「Reset Zoom: %s」，模组自带中文没有跟上（或改动了本包原有的措辞），按新英文改译。1.2.0、1.3.0 仍是旧英文。"
+   },
+   "justzoom.options.reset_zoom_factor_when_stop_zooming.desc": {
+    "value": "启用后，停止缩放时会重置为基础缩放，\n而不会记住上次的缩放级别。",
+    "why": "2.2.1 的 justzoom_neoforge_3.1.0_MC_1.21.1 把英文从「If enabled, the zoom factor will be re…」改成「If enabled, zoom resets to Base Zoom w…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "integratedscripting": {
+   "info_book.integratedscripting.advanced.external_editing.text2": {
+    "value": "脚本文件位于&oworld/integratedscripting/scripting-disks/&r目录下（单人世界见&osaves/&r目录）。各&l脚本磁盘&r分属不同的子目录，目录名称则分别是它们的ID。&l脚本磁盘&r的目录下即是该磁盘中存有的所有脚本文件。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「Script files are accessible via the &oworld/integratedscripting/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」改成「Script files are accessible via the &oworld/integratedscripting/scripting-disks/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "info_book.integratedscripting.terminal.text7": {
+    "value": "编辑器支持有限的语法高亮，并会把第一处语法错误所在的行标成红色。将鼠标悬停在那一行上可以查看错误信息。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「While the editor will perform limited syntax highlighting, it is not able to detect syntax errors at this time. Syntax errors will be reported when executing scripts via &lVariable Cards&r.」改成「The editor performs limited syntax highlighting, and marks the line of the first syntax error in red. Hover over that line to see the error message.」。译文照抄 atm10-zh-cn 8.5 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "info_book.integratedscripting.writing.methods.text4": {
+    "value": "例如，全局函数&oitemstackIsStackable&r接受单个&8物品&0参数，并返回一个&9布尔型&0。相应的对象方法为&oisStackable&r，不接受参数。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「For example, the global function &oite…」改成「For example, the global function &oite…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "info_book.integratedscripting.tutorials.functions.text7": {
+    "value": "此示例脚本中调用了物品的内置方法，诸如&oisStackable()&r和&osize()&r。有关哪些方法可用的详细信息，后续可见完整手册。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「In this example script, you will see t…」改成「In this example script, you will see t…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "not_enough_glyphs": {
+   "arsomega.glyph_desc.glyph_propagate_underfoot": {
+    "value": "令法术的剩余部分作用于目标下方的方块。若目标当前正骑乘其他实体，则令剩余部分作用于坐骑。",
+    "why": "2.2.1 的 not_enough_glyphs-1.21.1-4.6.4 把英文从「Takes the remainder of the spell and c…」改成「Takes the remainder of the spell and c…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "ftbquests": {
+   "key.ftbquests.gui_quest_panel.add_image": {
+    "value": "插入图片",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Insert Line」改成「Insert Image」。这两个按键名在旧版里是互相写反的。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.ftbquests.gui_quest_panel.add_line": {
+    "value": "插入行",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Insert Image」改成「Insert Line」。这两个按键名在旧版里是互相写反的。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "ftbquests.reward.team_reward": {
+    "value": "每队奖励",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Team Reward」改成「Per-Team Reward」。译文照抄 atm10-zh-cn 8.5 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "ftbquests.gui.saved_as_file": {
+    "value": "任务已保存至客户端 [%s]",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Quests saved on client in %s」改成「Quests saved on client in [%s]」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "sophisticatedstorage": {
+   "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": {
+    "value": "在储罐和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n允许过滤泵送的流体",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped」改成「Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped」。译文照抄 atm10sky-zh_cn 2.5.0 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "item.sophisticatedstorage.xp_pump_upgrade.tooltip": {
+    "value": "在储罐和玩家之间泵送经验",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps experience between Tank upgrade and player」改成「Pumps experience between a tank and the player」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "item.sophisticatedstorage.pump_upgrade.tooltip": {
+    "value": "在储罐和相邻方块之间泵送流体",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps fluids between Tank upgrade and adjacent blocks」改成「Pumps fluids between a tank and adjacent blocks」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "reliquary": {
+   "reliquary.configuration.huntableEntitiesBlacklist": {
+    "value": "被阻挡的追踪实体（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Tracked Entities」改成「Blocked Tracked Entities (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "reliquary.configuration.pushableProjectilesBlacklist": {
+    "value": "被阻挡的弹射物推开（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Push Projectiles」改成「Blocked Push Projectiles (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "reliquary.configuration.pushableEntitiesBlacklist": {
+    "value": "被阻挡的推开实体（已弃用）",
+    "why": "2.2.1 的 reliquary-1.21.1-2.0.87.1606 把英文从「Blocked Push Entities」改成「Blocked Push Entities (Deprecated)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "xnet": {
+   "message.xnet.wireless_router.header": {
+    "value": "用路由网络线缆连接到路由器，线缆两端各接一个路由连接器。",
+    "why": "2.2.1 的 xnet-1.21-7.0.9 把英文从「With this block you can connect multiple channels remotely. Connect this to a normal router using a router cable」改成「Link to a Router with Routing Network Cable and a Routing Connector at each end.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "message.xnet.router.header": {
+    "value": "控制器一侧用彩色连接器，路由网络一侧用路由连接器。",
+    "why": "2.2.1 的 xnet-1.21-7.0.9 把英文从「With this block you can connect multiple channels (controllers)」改成「Use colored Connectors for Controllers and Routing Connectors for the routing network.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "cobblemonraiddens": {
+   "message.cobblemonraiddens.raid.no_unique_key": {
+    "value": "加入这场团体战需要 %s！",
+    "why": "2.2.1 的 cobblemonraiddens-neoforge-0.14.4-1.21.1 把英文从「You need a special item to join this raid!」改成「You need %s to join this raid!」。新英文多了一个 %s。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  },
+  "apokinetics": {
+   "apokinetics.ponder.apokinetic_wrench.text_1": {
+    "value": "主动模式下可打开兼容机器的镶孔。潜行右击空气可切换到被动模式，此时扳手执行普通 Create 扳手的全部操作。潜行对方块使用时，始终保留普通的拆卸功能。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把这条英文改成「Active mode opens sockets on compatible machines. Sneak-right-click empty air to switch to Passive mode for all normal Create Wrench actions. Sneak-use on a block always retains normal pickup.」。公共树那份是按 1.2.0 的英文译的。"
+   },
+   "tooltip.apokinetics.wrench.shift": {
+    "value": "潜行对方块使用，可像普通 Create 扳手一样拆下方块。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把这条英文改成「Sneak-use a block for normal Create Wrench pickup.」。公共树那份是按 1.2.0 的英文译的。"
+   },
+   "gui.apokinetics.factory_scanner.details_empty": {
+    "value": "选中一台机器，即可查看其工序状态与诊断结果。",
+    "why": "2.2.1 的 apokinetics-1.0.12 把英文从「Hover or select a machine to inspect its process state and diagnosis.」改成「Select a machine to inspect its process state and diagnosis.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   }
+  }
+ },
+ "files": {
+  "books-2.2.1": {
+   "why": "AE2 Import Export Card 1.9.1（fileID 8961599）与 Oracle Index 1.4.1（fileID 9506889）改写了导览书：ae2importexportcard-index.md 与 oracle-index 的 developer/setup、search、user_guide 三页。这两份 jar 与 atm10-zh-cn 8.6 是同一份，译文照抄它的 books-8.2。Oracle Index 两条路径各放一份，照抄 atm10sky-zh_cn 的 books-2.0.7。1.2.0 与 1.3.0 的 jar 仍是旧正文，公共树保留旧中文，因此本版必须叠加 books-2.2.1。"
+  }
+ }
+}

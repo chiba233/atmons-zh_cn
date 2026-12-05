@@ -126,5 +126,17 @@
   "info_book.integratedcrafting.crafting_interface.attuned_recipes.text1": "&l调谐合成接口&r会把目标机器的&o全部&r配方公开出去，交给网络的配方可能远超你的本意——光一个工作台就有好几百条。因此它的界面会把绑定机器的每一条配方排成产物图标网格，由你决定网络能用哪些。",
   "info_book.integratedcrafting.crafting_interface.attuned_recipes.text2": "带&2绿色边框&0的配方已公开给网络。点击一条会让它变成&4红色边框&0并置灰，也就是从网络中移除，新的合成作业不会再用它。再点一次就恢复。把鼠标悬停在配方上会显示它的产物、配方名和所需材料。",
   "info_book.integratedcrafting.crafting_interface.attuned_recipes.text3": "要一次改动大量配方，按住鼠标键在它们上面拖动。起点那条配方决定这次拖动是启用还是禁用，所以一个手势两种用法都有。",
-  "info_book.integratedcrafting.crafting_interface.attuned_recipes.text4": "搜索框可以匹配配方名、模组名和配方 ID。&l启用&r、&l禁用&r和&l反选&r按钮作用于当前搜索匹配到的配方，成千上万条配方的机器正是靠这一点才用得下去：搜索 &ominecraft:&r 再按&l禁用&r，一次就能把所有原版配方藏起来。"
+  "info_book.integratedcrafting.crafting_interface.attuned_recipes.text4": "搜索框可以匹配配方名、模组名和配方 ID。&l启用&r、&l禁用&r和&l反选&r按钮作用于当前搜索匹配到的配方，成千上万条配方的机器正是靠这一点才用得下去：搜索 &ominecraft:&r 再按&l禁用&r，一次就能把所有原版配方藏起来。",
+  "gui.integratedcrafting.partinterface.slot.message.empty": "该变量不包含任何配方。",
+  "gui.integratedcrafting.partinterface.slot.message.valid.multiple": "有 %s 个配方对标靶有效。",
+  "gui.integratedcrafting.partinterface.slot.message.partial": "目标只能接受 %s 个配方，共 %s 个。",
+  "gui.integratedcrafting.partinterface.slot.message.list.infinite": "不支持无限长的配方列表。",
+  "gui.integratedcrafting.partinterface.slot.message.list.toolarge": "列表过长：只使用前 %s 个配方。",
+  "advancement.integratedcrafting.craft_crafting_interface_enumerated": "合成⁴接口",
+  "advancement.integratedcrafting.craft_crafting_interface_enumerated.desc": "合成一个枚举合成接口",
+  "parttype.integratedcrafting.interface_crafting_enumerated": "枚举合成接口",
+  "parttype.integratedcrafting.interface_crafting_enumerated.info": "处理单个列表变量中全部配方的合成。",
+  "aspect.integratedcrafting.write.operator.craft": "按运算符合成配方",
+  "aspect.integratedcrafting.write.operator.craft.info": "不需要输入，合成给定运算符返回的配方。运算符返回空配方时不合成任何东西。",
+  "info_book.integratedcrafting.crafting_interface.basics.text5": "&l枚举合成接口&r接受一张保存着&l配方列表&r的变量卡，并把该列表中的每一个配方都公开给网络。这样你就可以用逻辑推导出一个接口的配方，例如把&l机器读取器&r指向一台机器，或者对一个配方列表做筛选。无限长的列表不受支持，过长的列表会在一个上限处截断，该上限可以在配置里修改。"
 }

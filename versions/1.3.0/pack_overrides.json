@@ -49,5 +49,17 @@
     "why": "1.3.0 的 moonlight 把这个标题从「More Mods by Supplementaries Team」改成「Discover Mods」，不再特指某个团队。1.2.0 仍是旧标题。"
    }
   }
+ },
+ "files": {
+  "books-1.3.0": {
+   "why": "本版的 XNet 7.0.7、RFTools Builder 7.0.6、RFTools Power 7.0.6、Railcraft Reborn 1.2.10 里，RFTools 手册的路由器、线缆、连接器、无线路由器、建造机偏移、护盾、维度能量单元七页与铁路手册的高速轨道页，英文都与 1.3.0 逐字节相同。2.2.1 的 XNet 7.0.9、RFTools Builder 7.0.10、RFTools Power 7.0.9、Railcraft Reborn 1.2.18 改写了这八页，导览书按 2.2.1 生成，发到本版会描述本版没有的内容。这一层是按本版英文生成的中文页，与 atm10sky-zh_cn 的 books-2.3.1 同款，其中七页逐字节相同。"
+  }
+ },
+ "literal": {
+  "data/ars_nouveau/recipe/tomes/frantastic_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.1.jar",
+   "sha1": "4315685d87cdb3730c26703deb80cc7ba0b5c4e4",
+   "why": "本版 Ars Nouveau 5.13.1 的这份配方与 1.2.0 的 5.13.0 逐字节相同。2.2.1 的 5.13.5 在 linger 的 trailEffect 里加了运动类型 ars_nouveau:gravity_field。写死正文的书按 2.2.1 的 jar 生成，不登记的话本版拿到的是 2.2.1 的配方数据。"
+  }
  }
 }

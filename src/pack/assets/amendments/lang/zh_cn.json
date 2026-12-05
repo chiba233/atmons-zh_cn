@@ -1,5 +1,17 @@
 {
   "entity.amendments.medium_fireball": "中型火球",
   "entity.amendments.medium_dragon_fireball": "中型龙息火球",
-  "message.amendments.ebe_warning": "[Amendments] 检测到已安装 Enhanced Block Entities。在它自己的配置里关掉对应选项之前，告示牌的渲染会出错，悬挂告示牌也不会摆动。"
+  "message.amendments.ebe_warning": "[Amendments] 检测到已安装 Enhanced Block Entities。在它自己的配置里关掉对应选项之前，告示牌的渲染会出错，悬挂告示牌也不会摆动。",
+  "amendments.configuration.projectiles.extra_particles": "额外粒子",
+  "amendments.configuration.projectiles.extra_particles.description": "雪球飞行时会留下雪花轨迹，命中时生成更多雪花",
+  "amendments.configuration.treading_water_swim": "踩水",
+  "amendments.configuration.treading_water_swim.surface_swimming": "水面游泳",
+  "amendments.configuration.treading_water_swim.surface_swimming.description": "在水中按住跳跃时，玩家会露出头停在水面，而不是上下浮动",
+  "amendments.configuration.treading_water_swim.surface_auto_float": "水面自动漂浮",
+  "amendments.configuration.treading_water_swim.surface_auto_float.description": "不用按住跳跃也会自动浮在水面。潜行可下潜",
+  "amendments.configuration.treading_water_swim.water_jump_needs_depth": "水中上蹿需要水深",
+  "amendments.configuration.treading_water_swim.water_jump_needs_depth.description": "玩家只有在水深没过胸口或紧挨岸边时，才能在水中把自己往上推",
+  "amendments.configuration.treading_water_swim.enabled.description": "玩家和类人生物在水中直立时，会像游泳一样摆动手脚",
+  "amendments.configuration.treading_water_swim.leg_splay": "双腿外张",
+  "amendments.configuration.treading_water_swim.leg_splay.description": "直立游泳时双腿稍微向两侧张开"
 }

@@ -313,7 +313,7 @@
     "text"
    ],
    "$(#800)isConnectedToDrone()/$$(p)Returns true if a Drone has connected with this Drone Interface (when the Drone's program has arrived at the ComputerCraft piece and made a connection).",
-   "$(#800)isConnectedToDrone()/$$(p)如果有一只无人机已连接到此无人机接口，则返回 true（即当无人机的程序到达 ComputerCraft 部件并建立连接时）。"
+   "$(#800)isConnectedToDrone()/$$(p)如果有一架无人机已连接到此无人机接口，则返回 true（即当无人机的程序到达 ComputerCraft 部件并建立连接时）。"
   ],
   [
    [

@@ -61,7 +61,7 @@
     "text"
    ],
    "When all is set, the $(bold)Add Trade/$ button will become clickable. This trade will be visible to other players in their $(item)Amadron Tablet/$ just like any normal offers.$(p)An important difference is that there is no unlimited stock: you must add your resources to the selling inventory/tank. A $(thing)Drone/$ will arrive to pick up these resources; when pick-up is complete, the stock will be increased. Stock levels for custom offers are shown in the $(item)Amadron Tablet/$ GUI.",
-   "当一切设置完成后，$(bold)添加交易/$按钮就会变为可点击。该交易会像其他普通报价一样，显示在其他玩家的$(item)亚马龙平板电脑/$中。$(p)一个重要的区别是，这里没有无限库存：你必须将你的资源放入出售用的容器/储罐中。随后会有一只$(thing)无人机/$前来取走这些资源；当取货完成后，库存就会增加。自定义报价的库存量会显示在$(item)亚马龙平板电脑/$ GUI 中。"
+   "当一切设置完成后，$(bold)添加交易/$按钮就会变为可点击。该交易会像其他普通报价一样，显示在其他玩家的$(item)亚马龙平板电脑/$中。$(p)一个重要的区别是，这里没有无限库存：你必须将你的资源放入出售用的容器/储罐中。随后会有一架$(thing)无人机/$前来取走这些资源；当取货完成后，库存就会增加。自定义报价的库存量会显示在$(item)亚马龙平板电脑/$ GUI 中。"
   ],
   [
    [

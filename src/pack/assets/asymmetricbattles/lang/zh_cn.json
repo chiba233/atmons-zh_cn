@@ -1,0 +1,17 @@
+{
+  "asymmetricbattles.battle.types.horde": "群聚对战",
+  "asymmetricbattles.battle.types.quadruples": "四打对战",
+  "asymmetricbattles.battle.types.pentuples": "五打对战",
+  "asymmetricbattles.battle.types.sextuples": "六打对战",
+  "asymmetricbattles.battle.types.raid": "团体战",
+  "asymmetricbattles.battle.types.raid_singles": "单打对战",
+  "asymmetricbattles.battle.types.raid_doubles": "双打对战",
+  "asymmetricbattles.battle.types.raid_triples": "三打对战",
+  "asymmetricbattles.battle.types.raid_quadruples": "四打对战",
+  "asymmetricbattles.battle.types.raid_pentuples": "五打对战",
+  "asymmetricbattles.battle.types.raid_sextuples": "六打对战",
+  "asymmetricbattles.config.enable_pvp_challenges": "启用 PvP 挑战",
+  "asymmetricbattles.config.enable_debug": "启用调试",
+  "cobblemon.battle.invalid_dummy": "试图开始一场对战，但有一方连一个有效的参与者都没有。",
+  "cobblemon.battle.pokeball_not_alone": "只有野生宝可梦单独出现时才能收服它！"
+}

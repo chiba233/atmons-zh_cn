@@ -1,11 +1,11 @@
 ---
 name: add-pack-version
-description: 给本仓库加一个新的 All the Mons 整合包版本（例如 1.4.0）：声明构建目标、取 CI 生成的基线入库、处理 CI 报红、补译新版带进来的文本、写文档，全部放在一个「适配 <版本>」的 PR 里。用于 All the Mons 发了新版、要让汉化包支持它的时候。
+description: 给本仓库加一个新的 All the Mons 整合包版本（例如 1.4.0）：声明构建目标、取 CI 生成的基线入库、处理 CI 报错、补译新版带进来的文本、写文档，全部放在一个「适配 <版本>」的 PR 里。用于 All the Mons 发了新版、要让汉化包支持它的时候。
 ---
 
 # 新版本入库
 
-All the Mons 发了新版，要让汉化包支持它。整个适配放在**一个分支、一个 PR** 里，标题写 `feat: 适配 <版本>`。不按模组拆成多个 PR。
+All the Mons 发了新版，要让汉化包支持它。整个适配放在一个分支、一个 PR 里，标题写 `feat: 适配 <版本>`。不按模组拆成多个 PR。
 
 先读 `AGENTS.md`，尤其是「覆盖率与缺口的口径」和「Git 与 PR」。
 
@@ -31,7 +31,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 
 ## 第二步：取 CI 生成的基线入库
 
-推送后，`build` 会故意报红。它会上传 artifact `new-version-baseline-<版本>`，里面有：
+推送后，`build` 会故意失败。它会上传 artifact `new-version-baseline-<版本>`，里面有：
 
 - `versions/<版本>/overrides.sha256`：官方 overrides 的内容指纹
 - `versions/<版本>/generated_baseline.txt`：这一版生成物的实测条数
@@ -50,19 +50,20 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 | artifact `productive-trees-baseline` | 提交 `versions/db/<版本>/productive_trees.json` |
 | artifact `quest-baseline` 或 `vaultpatcher-db` | 提交对应的 `versions/db/*/` 文件 |
 
-闸红了是包不达标。改内容，不改闸。
+检查失败说明包不达标。改内容，不改检查。
 
 ## 第三步：版本层沿用上一版
 
 逐项对照上一版的 `versions/<上一版>/`，判断哪些在新版仍然适用：
 
 - `pack_overrides.json`：每一层都按新版 jar 判断是否仍适用，写明 `why`（哪个 jar、与哪一版逐字节相同）。
+- `pack_overrides.json` 的 `literal`：新版成为生成基准后，写死正文的书改按新版的 jar 生成。把 `src/books/literal/` 登记的每个文件在新版与各旧版的 jar 里逐字节比，原件与新版不同的旧版都要登记。已有的登记套出来与新的公共树相同时，CI 报「白写」，说明新版与这一版的原件又一致了，撤掉这条。
 - `quest_overrides.snbt`：上一版有、新版仍需要的覆盖照抄。漏掉的话，旧问题会在新版里回来。
 - `quest_untranslated.json`：上一版登记为不译的键，在新版逐条重判。上游删掉的键要跟着去掉。
 
 ## 第四步：找出新版带进来的文本
 
-底本用这一版钉的 jar：
+底本用这一版记录的 jar：
 
 - 新版 jar：`versions/db/<版本>/jars.json` 入库后，用 `fetch_one_jar.py <版本> <文件名> <目录>` 取。装好的整合包确实是这一版时，才能直接读它的 `mods/`。
 - 旧版 jar：`fetch_one_jar.py <上一版> <文件名> <目录>`。
@@ -74,7 +75,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 | 模组 lang | 按 `AGENTS.md`「覆盖率与缺口的口径」求差：新版 `en_us` 减旧版，再减模组自带 `zh_cn`、本包 `zh_cn`、整合包 `kubejs/assets` |
 | 任务书 | 对比上游 `lang/en_us` 与 ATM 自带的 `lang/zh_cn`。新章节和新任务键常常整章没有中文 |
 | 任务书标题横幅 | 新章节的横幅在 `scripts/gen_quest_banners.py` 登记 |
-| 导览书 | 只补**完全没有中文**的新页。模组自带中文跟不上新英文时，不覆盖，除非这份中文公认很烂 |
+| 导览书 | 只补完全没有中文的新页。模组自带中文跟不上新英文时，不覆盖，除非这份中文公认很烂 |
 | 导览书散文页的指纹 | 两版钉的是同一个 fileID 时字节必同，不用分叉。确实不同才按语义定去向：逐页核过等价的记 `equivalent_sha1`，正文真改了的出整页译文并记 `variants` |
 | VaultPatcher | 升级了的 jar 由 CI 重新核对，按 `vaultpatcher-db` 的结果处理 |
 | 可选的拼音搜索 JEC | 查有没有新版，以及新版是否还能注入升级后的 JEI、终端类模组 |

@@ -1,0 +1,8 @@
+{
+ "edits": {
+  "kubejs/assets/compact_machines/lang/zh_cn.json": {
+   "which": "all",
+   "why": "1.2.0 的 overrides 里只有 kubejs/assets/compactmachines/，没有 compact_machines/。新路径是 2.2.1 挪过去的，这一版由旧路径那份映射改。"
+  }
+ }
+}

@@ -183,5 +183,18 @@
   "text.autoconfig.cobblemonraiddens/client.option.show_particles": "渲染团体战水晶的粒子效果",
   "text.autoconfig.cobblemonraiddens/client.title": "团体战巢穴设置",
   "travelerstitles.cobblemonraiddens.raid_dimensions": "？？？",
-  "xei.cobblemonraiddens.raid_shard": "带着它打通团体战，就能慢慢积攒团体战能量。充满之后，在团体战巢穴水晶上使用它即可开启一场特殊团体战。"
+  "xei.cobblemonraiddens.raid_shard": "带着它打通团体战，就能慢慢积攒团体战能量。充满之后，在团体战巢穴水晶上使用它即可开启一场特殊团体战。",
+  "advancement.cobblemonraiddens.raid_adventure.title": "我要去冒险啦！",
+  "advancement.cobblemonraiddens.raid_adventure.description": "完成一次团体战冒险。",
+  "feature.cobblemonraiddens.adventure": "冒险",
+  "item.cobblemonraiddens.wishing_piece": "许愿星块",
+  "item.cobblemonraiddens.wishing_piece.cannot": "现在还不能对这个团体战巢穴使用许愿星块！",
+  "item.cobblemonraiddens.wishing_piece.tooltip": "对团体战巢穴使用，可以将其刷新",
+  "item.cobblemonraiddens.wishing_piece.tooltip.min": "最小：%s",
+  "item.cobblemonraiddens.wishing_piece.tooltip.max": "最大：%s",
+  "message.cobblemonraiddens.raid.adventure_started": "团体战冒险已经开始了。",
+  "message.cobblemonraiddens.raid.no_unique_key_with_component": "加入这场团体战需要特殊的 %s！",
+  "screen.cobblemonraiddens.adventure.title": "选择你的道路",
+  "stat.cobblemonraiddens.adventure_completed": "完成的团体战冒险",
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_adventure": "团体战冒险光柱"
 }

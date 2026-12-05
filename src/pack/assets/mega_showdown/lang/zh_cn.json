@@ -243,5 +243,13 @@
   "mega_showdown.ui.crown": "王者形态",
   "mega_showdown.ui.primal": "原始回归",
   "tooltip.mega_showdown.diantha_mega_charm.tooltip": "§7其中嵌着一颗钥石，能让携带超级石的宝可梦超级进化",
-  "tooltip.mega_showdown.zinnia_mega_anklet.tooltip": "§7其中嵌着一颗钥石，能让携带超级石的宝可梦超级进化"
+  "tooltip.mega_showdown.zinnia_mega_anklet.tooltip": "§7其中嵌着一颗钥石，能让携带超级石的宝可梦超级进化",
+  "item.mega_showdown.absolite_z": "阿勃梭鲁进化石Z",
+  "tooltip.mega_showdown.absolite_z.tooltip": "§7允许阿勃梭鲁超级进化为超级阿勃梭鲁Z",
+  "item.mega_showdown.garchompite_z": "烈咬陆鲨进化石Z",
+  "tooltip.mega_showdown.garchompite_z.tooltip": "§7允许烈咬陆鲨超级进化为超级烈咬陆鲨Z",
+  "item.mega_showdown.lucarionite_z": "路卡利欧进化石Z",
+  "tooltip.mega_showdown.lucarionite_z.tooltip": "§7允许路卡利欧超级进化为超级路卡利欧Z",
+  "cobblemon.ability.auraguard": "波导防护",
+  "cobblemon.ability.auraguard.desc": "因接触类招式而受到的伤害会减半。"
 }

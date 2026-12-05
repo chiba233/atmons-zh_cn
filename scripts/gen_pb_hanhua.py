@@ -2,29 +2,27 @@
 # atmons-zh_cn — All the Mons 简体中文汉化补丁
 # Copyright (C) 2026 星野夢華 (Hoshino Yumeka)
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""资源蜜蜂汉化生成器 —— 单一真源，产出双端脚本。
+"""资源蜜蜂汉化生成器：从唯一来源生成客户端与服务端脚本。
 
-真源：src/pack/assets/productivebees/lang/zh_cn.json 的
-entity.productivebees.* 键。禁止在别处手写第二份蜂名表。
+来源：src/pack/assets/productivebees/lang/zh_cn.json 的 entity.productivebees.* 键，不在别处另写蜂名表。
 
-产出（全部落在出货树 build/common/ 里，不入 git）：
-  kubejs/client_scripts/pb_hanhua_tooltip.js       显示层（tooltip/名牌）
-  kubejs/server_scripts/pb_hanhua_cage_migrate.js  数据迁移（按 ID 查权威译名）
+产出（都在出货树 build/common/ 里，不入 git）：
+  kubejs/client_scripts/pb_hanhua_tooltip.js       显示层（tooltip、名牌）
+  kubejs/server_scripts/pb_hanhua_cage_migrate.js  数据迁移（按 ID 查译名）
   build/snapshots/pb_upstream_en_us.json           上游 en_us 快照（离线重跑用）
 
-架构原则（重构 + 对抗测试后固化）：
-  - 数据层不注入中文：服务端数据保持上游英文/ID，否则与 JEI/配方分裂
-  - 玩家自定义名（命名牌/铁砧）神圣：改写（服务端迁移）与翻译（客户端名牌）
-    都必须过 PB_SYS 安全闸——只收"系统会生成的完整名字"；
-    裸 TitleCase 单词（Amber/Diamond 等）绝不入闸，系统从不以该形态生成名字
-  - 所有 JS 查表/闸门用 hasOwnProperty，防 Object.prototype 键穿透
-    （玩家命名 'constructor'/'toString' 曾可穿透 `in` 闸门）
-  - 上游 en_us 重名（两只蜂同叫 'Amber Bee'）→ 歧义英文名不入显示映射表
-    （宁显示英文也不张冠李戴；数据迁移按 ID 不受影响）
-  - 显示层"类型行"只做整段精确匹配，禁止贪婪替换
+规则：
+  - 服务端数据保持上游英文和 ID，注入中文会与 JEI、配方对不上。
+  - 玩家自定义名（命名牌、铁砧）不许改：服务端迁移与客户端名牌翻译都只处理 PB_SYS 里
+    系统会生成的完整名字。系统从不生成裸 TitleCase 单词（Amber、Diamond 等），所以不收。
+  - JS 查表一律用 hasOwnProperty，防止 Object.prototype 上的键穿透
+    （玩家命名为 'constructor'、'toString' 时能穿透 `in`）。
+  - 上游 en_us 里重名的英文（两只蜂都叫 'Amber Bee'）不进显示映射表，显示英文也不能张冠李戴。
+    数据迁移按 ID，不受影响。
+  - 显示层的类型行只做整段精确匹配。
 
 用法: python3 scripts/gen_pb_hanhua.py [PB jar 路径 | en_us 快照.json]
-      不给参数就按 ATM_PACK_ROOT/mods/productivebees-*.jar 认
+      不给参数就用 ATM_PACK_ROOT/mods/productivebees-*.jar
 """
 import json
 import os
@@ -37,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PACK_LANG = PACK / 'assets/productivebees/lang/zh_cn.json'
 SNAPSHOT = snapshot('pb_upstream_en_us.json')
 
-# 历史上用过、后被否掉的中文译名 → 归一到权威译名（均为 fbi 蜂旧译）
+# 用过后被否掉的中文译名，统一换成现行译名（都是 fbi 蜂的旧译）
 LEGACY_ZH = ['联调蜂', '神蜂特工队', 'fbi蜜蜂']
 LEGACY_ZH_TARGET_ID = 'fbi'
 
@@ -182,7 +180,7 @@ def main() -> None:
         bid2zh['productivebees:' + base + '_bee'] = zh
     bid2zh['minecraft:bee'] = pack.get('entity.minecraft.bee', '蜜蜂')
 
-    # 安全闸集合：只收"系统会生成的完整名字"。裸 TitleCase 单词绝不入闸。
+    # 安全集合只收系统会生成的完整名字，不收裸 TitleCase 单词。
     sys_names = set()
     for base, zh in id2zh.items():
         sys_names.add(zh)
@@ -216,7 +214,7 @@ function pbTranslate(s) {
     })
     // 形态2: 英文名整词（歧义名已在生成期剔除）
     ns = ns.replace(PB_EN_RE, function (mm) { return pbOwn(PB_EN2ZH, mm) ? PB_EN2ZH[mm] : mm })
-    // 形态3: 类型行 "类型: Kamikaz (100%)" —— 整段精确匹配
+    // 形态3: 类型行 "类型: Kamikaz (100%)"，整段精确匹配
     ns = ns.replace(/(类型|Type)([:：]\\s*)([A-Za-z][A-Za-z' .-]*?)(\\s*\\(\\d+%\\))/g,
         function (mm, a, b, c, d) {
             return a + b + (pbOwn(PB_TYPE2ZH, c) ? PB_TYPE2ZH[c] : c) + d
@@ -242,7 +240,7 @@ function pbTranslate(s) {
 
     client = ('// 汉化补丁 · 资源蜜蜂显示层 (蜂笼/基因样本/蜜蜂小食 tooltip + 实体名牌)\n'
               '// Copyright (C) 2026 星野夢華 (Hoshino Yumeka) · SPDX-License-Identifier: GPL-3.0-or-later\n'
-              '// !! 本文件由 scripts/gen_pb_hanhua.py 生成，勿手改；译名真源是资源包 zh_cn !!\n'
+              '// !! 本文件由 scripts/gen_pb_hanhua.py 生成，勿手改。译名来源是资源包 zh_cn !!\n'
               'const PB_ID2ZH = ' + j(id2zh) + ';\n'
               'const PB_EN2ZH = ' + j(en2zh) + ';\n'
               'const PB_TYPE2ZH = ' + j(type2zh) + ';\n'
@@ -291,9 +289,9 @@ console.info('[pb_hanhua] 显示层已注册 (ID:' + Object.keys(PB_ID2ZH).lengt
 
     server = ('// 汉化补丁 · 资源蜜蜂数据迁移 (服务端)\n'
               '// Copyright (C) 2026 星野夢華 (Hoshino Yumeka) · SPDX-License-Identifier: GPL-3.0-or-later\n'
-              '// !! 本文件由 scripts/gen_pb_hanhua.py 生成，勿手改；译名真源是资源包 zh_cn !!\n'
+              '// !! 本文件由 scripts/gen_pb_hanhua.py 生成，勿手改。译名来源是资源包 zh_cn !!\n'
               '// 只动纯显示字段（蜂笼 custom_data.name / 实体 CustomName），按 NBT 的\n'
-              '// entity/type ID 查权威译名。玩家自定义名由 PB_SYS 安全闸保护。\n'
+              '// entity/type ID 查译名。玩家自定义名由 PB_SYS 安全集合保护。\n'
               'const PB_BID2ZH = ' + j(bid2zh) + ';\n'
               'const PB_SYS = ' + j(sys_obj) + ';\n'
               '''
@@ -337,7 +335,7 @@ PlayerEvents.tick(function (event) {
                 let zh = cageZh(tag)
                 if (zh === null) continue
                 let name = String(tag.getString('name'))
-                // 安全闸: 只改写已知系统生成名, 玩家自定义名(命名牌)绝不碰
+                // 只改写已知的系统生成名，不改玩家自定义名（命名牌）
                 if (!pbOwn(PB_SYS, name)) continue
                 if (zh !== name) {
                     tag.putString('name', zh)
@@ -373,7 +371,7 @@ EntityEvents.spawned(function (event) {
         }
         if (zh === null) return
         let nm = String(ent.getCustomName().getString())
-        // 安全闸: 只改写已知系统生成名, 玩家自定义名(命名牌)绝不碰
+        // 只改写已知的系统生成名，不改玩家自定义名（命名牌）
         if (!pbOwn(PB_SYS, nm)) return
         if (zh !== nm) {
             ent.setCustomName($Component.literal(zh))
@@ -390,9 +388,8 @@ console.info('[pb_hanhua] 数据迁移已注册 (ID表:' + Object.keys(PB_BID2ZH
     (COMMON / 'kubejs/client_scripts/pb_hanhua_tooltip.js').write_text(client, encoding='utf-8')
     (COMMON / 'kubejs/server_scripts/pb_hanhua_cage_migrate.js').write_text(server, encoding='utf-8')
     print(f'已生成: ID {len(id2zh)} | EN {len(en2zh)} | TYPE {len(type2zh)} '
-          f'| STYLE {len(style2zh)}/{len(canvas_styles)} | 迁移 {len(bid2zh)} | 闸门 {len(sys_names)}')
-    # 样式表推不出来的那些必须打出来：它们在游戏里就是一行英文，
-    # 只有把名单摆在构建日志里，换整合包时才看得见「本来推不出的现在能推了」。
+          f'| STYLE {len(style2zh)}/{len(canvas_styles)} | 迁移 {len(bid2zh)} | 安全集合 {len(sys_names)}')
+    # 样式表推不出的样式在游戏里显示英文。名单打在构建日志里，换整合包时才看得出哪些已经能推出。
     unresolved = sorted(canvas_styles - set(style2zh))
     if unresolved:
         print('  样式行仍为英文的 %d 种（来源模组不在本整合包里）: %s'

@@ -3,33 +3,21 @@
 # atmons-zh_cn — All the Mons 简体中文汉化补丁
 # Copyright (C) 2026 星野夢華 (Hoshino Yumeka)
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""神谕目录的书有两套目录约定，放错那条路径的译文永远不会被读。
+"""神谕目录的书有两套目录约定，放错路径的译文不会被读取。
 
-## 为什么要这道闸
-
-Oracle Index 按书里的 `sinytra-wiki.json` 选解析器（`DocsIndexer.detectDocsFormat`
-读它的 `schema` 字段，`equals("1")` 才走 V1）：
+Oracle Index 按书里的 `sinytra-wiki.json` 选择解析器（`DocsIndexer.detectDocsFormat` 读 `schema` 字段，
+`equals("1")` 才用 V1）：
 
     V1DocsFormat      content/      translated/       ← 不带点
     LegacyDocsFormat  .content/     .translated/      ← 带点
 
-两套路径长得几乎一样，放错了不报错、不留日志，书照常显示——只是显示英文。
-本仓库两套都有：正确路径下是生效的那份，另一条路径下留着历史遗留的旧文件。
-**旧文件是有意保留的**（仓库主人的惯例是「不影响就不删」），所以这道闸只拦
-「有译文放错了地方、导致该显示中文的地方显示英文」，对残留文件只报个数、不拦。
+两套路径几乎一样，放错了不报错、不留日志，书照常显示，只是显示英文。本仓库两套路径下都有文件：正确
+路径下的生效，另一条路径下是保留的旧文件。这里只拦译文放错位置导致显示英文的情况，旧文件只报告数量。
 
-各版本的 mod 版本不同、schema 声明也可能不同，所以按版本各判一次。
+各版本的 mod 版本和 schema 声明可能不同，所以逐版本判断：出货树里每个 `assets/oracle_index/books/<书>/`
+下的译文目录，必须与该版本 mod jar 里这本书声明的 schema 相符，不符就报出来，并写明应该移到哪里。
 
-## 判定
-
-出货树里每个 `assets/oracle_index/books/<书>/` 下，我们放的译文目录必须与该版本
-mod jar 里那本书声明的 schema 相符。不符就报出来，并写清该挪到哪。
-
-## fail-closed
-
-mods 目录不在、书在 jar 里找不到、sinytra-wiki.json 读不出来、
-出货树里一本书都没有——全部当红。放错路径本来就是「静默失效」，
-再让闸也静默跳过，等于两层都不设防。
+mods 目录不在、书在 jar 里找不到、sinytra-wiki.json 读不出来、出货树里一本书都没有，都按失败处理。
 
 用法:
     python3 scripts/compliance/check_oracle_index_paths.py <mods 目录> <出货树>
@@ -49,7 +37,7 @@ def die(msg):
 
 
 def schema_of(mods, book):
-    """从整合包的 jar 里现读那本书声明的 schema。找不到就红。"""
+    """从整合包的 jar 里读取这本书声明的 schema，找不到就失败。"""
     want = IN_JAR % book
     if not list(Path(mods).glob('*.jar')):
         die('%s 下一个 jar 都没有——判不了哪本书在这一版整合包里，不许放行' % mods)
@@ -62,19 +50,19 @@ def schema_of(mods, book):
         except Exception:
             continue
     if not found:
-        # 「这本书不在这一版整合包里」与「书在、但声明文件缺了」在这里长得一样，
-        # 后者放过就会把译文放到永远不会被读的那条路径上（且不报错）。所以要
-        # **正面证明**：全包没有任何 jar 提供这本书目录下的任何一个文件，才算书不在。
+        # 「这本书不在这一版整合包里」和「书在、但声明文件缺了」在这里看起来一样。后者放过的话，
+        # 译文会放到永远不会被读的路径上，而且不报错。所以要有正面证据：全包没有任何 jar 提供这本书
+        # 目录下的任何文件，才算书不在。
         prefix = 'assets/oracle_index/books/%s/' % book
         for jar in sorted(Path(mods).glob('*.jar')):
             try:
                 with zipfile.ZipFile(jar) as z:
                     if any(n.startswith(prefix) for n in z.namelist()):
-                        die('%s 提供了 %s 下的文件，却没有 %s —— 声明缺失，'
-                            '判不了就不许放行' % (jar.name, prefix, want))
+                        die('%s 提供了 %s 下的文件，却没有 %s：声明缺失，'
+                            '无法判断就失败' % (jar.name, prefix, want))
             except Exception:
                 continue
-        # 全包没有这本书的任何文件。不许就此跳过——登记过才行
+        # 全包没有这本书的任何文件。跳过前必须在 absent.py 登记
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from absent import allow_skip
         allow_skip('oracle_index/books/%s' % book, 'check_oracle_index_paths.py', mods, False)
@@ -85,7 +73,7 @@ def schema_of(mods, book):
 
 
 def content_rels(base):
-    """一本书的正文相对路径（只认 content/docs 那两棵，忽略别的杂物）。"""
+    """一本书的正文相对路径（只看 content/docs 这两个目录，忽略其他文件）。"""
     out = set()
     if not base.is_dir():
         return out
@@ -104,7 +92,7 @@ def main(argv):
     mods, tree = argv[1], Path(argv[2])
     root = tree / BOOKS
     if not root.is_dir():
-        die('%s 不在 —— 资源包没摊出来，这道闸等于没跑' % root)
+        die('%s 不存在，资源包没有组装出来，无法检查' % root)
     books = sorted(p.name for p in root.iterdir() if p.is_dir())
     if not books:
         die('%s 下一本书都没有' % root)
@@ -131,7 +119,7 @@ def main(argv):
         print('%s 《%s》%s → 只读 %s/（%d 个文件）%s'
               % ('❌' if any(x[0] == b for x in bad) else '✅', b, 
                  'schema=%s' % (schema or '无'), right, n,
-                 '；%s/ 下另有 %d 个不生效的旧文件（有意保留，不影响）' % (wrong, stale) if stale else ''))
+                 '，%s/ 下另有 %d 个不生效的旧文件（有意保留，不影响）' % (wrong, stale) if stale else ''))
 
     if bad:
         print()

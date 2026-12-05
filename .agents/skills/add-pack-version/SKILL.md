@@ -57,6 +57,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 逐项对照上一版的 `versions/<上一版>/`，判断哪些在新版仍然适用：
 
 - `pack_overrides.json`：每一层都按新版 jar 判断是否仍适用，写明 `why`（哪个 jar、与哪一版逐字节相同）。
+- `pack_overrides.json` 的 `literal`：新版成为生成基准后，写死正文的书改按新版的 jar 生成。把 `src/books/literal/` 登记的每个文件在新版与各旧版的 jar 里逐字节比，原件与新版不同的旧版都要登记。已有的登记套出来与新的公共树相同时，CI 报「白写」，说明新版与这一版的原件又一致了，撤掉这条。
 - `quest_overrides.snbt`：上一版有、新版仍需要的覆盖照抄。漏掉的话，旧问题会在新版里回来。
 - `quest_untranslated.json`：上一版登记为不译的键，在新版逐条重判。上游删掉的键要跟着去掉。
 

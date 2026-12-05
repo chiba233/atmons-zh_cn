@@ -94,6 +94,326 @@
    }
   },
   "jei": {
+   "jei.config.colors.colors.searchColors.description": {
+    "value": "选择开启颜色搜索时JEI能匹配的颜色名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Color values to search for.」改成「Choose the color names JEI can match when color search is enabled.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.colors.colors.searchColors": {
+    "value": "可搜索的颜色名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Colors」改成「Color Names for Search」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.colors.colors.description": {
+    "value": "颜色名称搜索的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to searching for colors of items in JEI」改成「Options for color-name search.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.logSuffixTreeStats.description": {
+    "value": "把搜索性能信息写入日志。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Log information about the suffix trees used for searching, to help debug JEI.」改成「Write search performance information to the log.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.logSuffixTreeStats": {
+    "value": "记录搜索统计信息",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Log Search Tree Statistics」改成「Log Search Statistics」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.debugInputs.description": {
+    "value": "显示额外的输入调试工具。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable Debug Inputs mode」改成「Show extra input debugging tools.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.debugGuis.description": {
+    "value": "显示额外的界面调试工具。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable Debug GUIs mode」改成「Show extra GUI debugging tools.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.debug.debug.description": {
+    "value": "用于测试和调试JEI的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options to help developers debug issues in JEI」改成「Options for testing and debugging JEI.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.modNameFormat.description": {
+    "value": "选择模组名称在物品提示框中的显示样式。去掉所有样式即可隐藏模组名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Formatting for the mod names in tooltips for JEI GUIs. Leave blank to disable.」改成「Choose how mod names appear in item tooltips. Remove all styles to hide mod names.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.modNameFormat": {
+    "value": "模组名称提示框样式",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Mod Name Format」改成「Mod Name Tooltip Style」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.modIdFormat.modName.description": {
+    "value": "在物品提示框中显示模组名称的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to displaying Mod Names」改成「Options for showing mod names in item tooltips.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxColumns.description": {
+    "value": "限制书签列表一次最多显示多少列。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of columns shown.」改成「Limit how many bookmark columns can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxColumns": {
+    "value": "书签列表最大列数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Columns」改成「Maximum Bookmark List Columns」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxRows.description": {
+    "value": "限制书签列表一次最多显示多少行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of rows shown.」改成「Limit how many bookmark rows can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.maxRows": {
+    "value": "书签列表最大行数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Rows」改成「Maximum Bookmark List Rows」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarkList.description": {
+    "value": "已保存书签与屏幕左侧书签列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to the Bookmark List (the list of bookmarked ingredients on the left side of the screen)」改成「Options for saved bookmarks and the bookmark list shown on the left side of the screen.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxColumns.description": {
+    "value": "限制原料列表一次最多显示多少列。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of columns shown.」改成「Limit how many ingredient columns can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxColumns": {
+    "value": "原料列表最大列数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Columns」改成「Maximum Ingredient List Columns」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxRows.description": {
+    "value": "限制原料列表一次最多显示多少行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max number of rows shown.」改成「Limit how many ingredient rows can be shown at once.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.maxRows": {
+    "value": "原料列表最大行数",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Max Rows」改成「Maximum Ingredient List Rows」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.ingredientList.description": {
+    "value": "屏幕右侧原料列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to the Ingredient List (the list of ingredients on the right side of the screen)」改成「Options for the ingredient list shown on the right side of the screen.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchIngredientAliases.description": {
+    "value": "让原料搜索也能匹配由模组和插件添加的其他名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search ingredient aliases (alternative names) that are added by plugins, in addition to ingredient names.」改成「Let ingredient search match extra names added by mods and plugins.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchIngredientAliases": {
+    "value": "搜索原料的其他名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Ingredient Aliases」改成「Search Extra Ingredient Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchShortModNames.description": {
+    "value": "让模组名称搜索匹配模组名称中各单词的首字母。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search by the shorthand first letters of a mod's name.」改成「Let mod-name search match the first letters of each word in a mod name.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchShortModNames": {
+    "value": "搜索模组名称首字母",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Short Mod Names」改成「Search Mod Name Initials」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModAliases.description": {
+    "value": "让模组名称搜索也能匹配由模组和插件添加的其他名称。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mod aliases (alternative names) that are added by plugins, in addition to mod names.」改成「Let mod-name search match extra names added by mods and plugins.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModAliases": {
+    "value": "搜索模组的其他名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Mod Aliases」改成「Search Extra Mod Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchModIds.description": {
+    "value": "让模组名称搜索也能匹配模组ID，例如minecraft。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mod IDs in addition to mod names.」改成「Let mod-name search also match mod IDs, like minecraft.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchAdvancedTooltips.description": {
+    "value": "同时搜索按F3+H开启Minecraft高级提示框后显示的额外文本。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search in advanced tooltips (visible with F3 + H).」改成「Include the extra tooltip text shown when Minecraft advanced tooltips are enabled with F3 + H.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.searchAdvancedTooltips": {
+    "value": "搜索高级提示框文本",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search Advanced Tooltips」改成「Search Advanced Tooltip Text」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.creativeTabSearchMode.description": {
+    "value": "按原料所在的创造标签页搜索。前缀：%",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for creative mode tab names (prefix: %).」改成「Search by the creative inventory tab that contains an ingredient. Prefix: %」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.creativeTabSearchMode": {
+    "value": "搜索创造标签页",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「%Creative Tab Search Mode」改成「Search Creative Inventory Tabs」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.resourceLocationSearchMode.description": {
+    "value": "搜索原料ID，例如minecraft:stone。前缀：&",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for identifiers (prefix: &).」改成「Search ingredient IDs like minecraft:stone. Prefix: &」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.resourceLocationSearchMode": {
+    "value": "搜索原料ID",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「&Identifier Search Mode」改成「Search Ingredient IDs」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.colorSearchMode.description": {
+    "value": "按原料的主色搜索。前缀：^",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for colors (prefix: ^).」改成「Search ingredients by their main color. Prefix: ^」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.colorSearchMode": {
+    "value": "搜索颜色名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「^Color Search Mode」改成「Search Color Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tooltipSearchMode.description": {
+    "value": "搜索原料提示框中显示的文字。前缀：$",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for tooltips (prefix: $).」改成「Search words shown in ingredient tooltips. Prefix: $」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tooltipSearchMode": {
+    "value": "搜索提示框文本",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「$Tooltip Search Mode」改成「Search Tooltip Text」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tagSearchMode.description": {
+    "value": "搜索把相关原料归为一组的标签，例如原木或锭。前缀：#",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for tags (prefix: #).」改成「Search tags that group related ingredients, such as logs or ingots. Prefix: #」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.tagSearchMode": {
+    "value": "搜索原料标签",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「#Tag Search Mode」改成「Search Ingredient Tags」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.modNameSearchMode.description": {
+    "value": "按添加该原料的模组名称搜索。前缀：@",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Search mode for mod names (prefix: @).」改成「Search by the name of the mod that adds each ingredient. Prefix: @」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.modNameSearchMode": {
+    "value": "搜索模组名称",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「@Mod Name Search Mode」改成「Search Mod Names」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.search.description": {
+    "value": "JEI筛选原料列表时检查哪些内容的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to how JEI searches recipes.」改成「Options for what JEI checks when filtering the ingredient list.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.sorting.description": {
+    "value": "配方与原料排序的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to how JEI sorts recipes and ingredients.」改成「Options for ordering recipes and ingredients.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.catchRenderErrorsEnabled.description": {
+    "value": "原料绘制失败时显示错误占位图，而不是让游戏崩溃。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Catch render errors from modded ingredients and attempt to recover from them instead of crashing.」改成「Show an error placeholder when an ingredient fails to draw, instead of crashing the game.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.catchRenderErrorsEnabled": {
+    "value": "防止原料渲染导致崩溃",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Catch Render Errors」改成「Prevent Ingredient Render Crashes」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.advanced.description": {
+    "value": "用于排查问题和处理特殊情况的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Advanced config options to change the way JEI functions.」改成「Options for troubleshooting and unusual cases.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.performance.description": {
+    "value": "以速度换取更低内存占用的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to performance optimizations in JEI.」改成「Options that trade speed for lower memory use.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.smoothScrollRate.description": {
+    "value": "启用平滑滚动时，鼠标滚轮每滚一格JEI滚动的距离。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Scroll rate for scrolling the mouse wheel in smooth-scrolling scroll boxes. Measured in pixels.」改成「How far JEI scrolls for each mouse-wheel step when smooth scrolling is enabled.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.smoothScrollRate": {
+    "value": "平滑滚动距离",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Smooth Scroll Rate」改成「Smooth Scroll Distance」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.dragDelayInMilliseconds.description": {
+    "value": "按住鼠标按键多久后，JEI才把这次操作视为拖拽。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Number of milliseconds before a long mouse click is considered dragging the mouse.」改成「How long a mouse button must be held before JEI treats the action as dragging.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.dragDelayInMilliseconds": {
+    "value": "鼠标拖拽起始延迟",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Drag Delay」改成「Mouse Drag Start Delay」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input.description": {
+    "value": "键盘、鼠标与滚动的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Inputs in JEI.」改成「Keyboard, mouse, and scrolling options.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.input": {
+    "value": "控制",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Input」改成「Controls」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookupHistory.description": {
+    "value": "最近用于查询配方与用途的原料列表的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options for showing a history of ingredient lookups in JEI」改成「Options for the list of ingredients recently used for recipe and use lookups.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookupHistory": {
+    "value": "历史",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup History」改成「History」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupBlockTagsEnabled.description": {
+    "value": "查找方块物品的配方时，同时列出使用对应方块标签的配方。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「When searching for item tags, also include tags for the default blocks contained in the items.」改成「When looking up recipes for a block item, also include recipes that use matching block tags.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupBlockTagsEnabled": {
+    "value": "查找对应的方块标签",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup ItemBlock Tags」改成「Look Up Matching Block Tags」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupFluidContentsEnabled.description": {
+    "value": "查找桶或其他流体容器的配方时，同时列出其中所装流体的配方。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「When looking up recipes with items that contain fluids, also look up recipes for the fluids.」改成「When looking up recipes for a bucket or other fluid container, also include recipes for the fluid inside.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.lookupFluidContentsEnabled": {
+    "value": "查找物品内的流体",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Lookup Fluid Contents」改成「Look Up Fluids Inside Items」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.lookups.description": {
+    "value": "选择JEI查找时纳入哪些相关配方与用途的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to looking up uses and recipes for ingredients in JEI.」改成「Options for choosing which related recipes and uses JEI includes.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled.description": {
+    "value": "配方标签只接受一种原料时，隐藏提示框中标签内容那一行。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Hide tag content in tooltips when there is only one ingredient in the tag.」改成「Hide the tag contents line when a recipe tag only accepts one ingredient.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.tagContentTooltipEnabled.description": {
+    "value": "配方接受某个标签下的任意原料时，在提示框中列出符合的原料。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show tag content in tooltips when browsing recipe ingredients.」改成「When a recipe accepts any ingredient from a tag, show the matching ingredients in the tooltip.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.showCreativeTabNamesEnabled.description": {
+    "value": "显示原料所在的创造标签页。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show creative tab names in ingredient tooltips.」改成「Show which creative inventory tab an ingredient appears in.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.tooltips.description": {
+    "value": "提示框中额外信息的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Tooltips in JEI.」改成「Options for extra information shown in tooltips.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.bookmarks.description": {
+    "value": "把原料存入书签列表的相关选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Bookmarking ingredients and recipes.」改成「Options for saving ingredients to the bookmark list.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.showHiddenIngredients.description": {
+    "value": "显示通常不会出现在创造模式物品栏里的原料。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable showing ingredients that are not in the creative menu.」改成「Show ingredients that normally do not appear in the creative inventory.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.showHiddenIngredients": {
+    "value": "在JEI中显示隐藏的原料",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Hidden Ingredients」改成「Show Hidden Ingredients in JEI」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled.description": {
+    "value": "允许用JEI的快捷键把作弊获得的原料直接放进快捷栏槽位。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Enable cheating items into the hotbar by using Shift + numeric keys.」改成「Allow JEI hotkeys to place cheated ingredients directly into hotbar slots.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.giveMode.description": {
+    "value": "选择从JEI取出的作弊原料放到哪里。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Choose if JEI should give ingredients directly to the inventory or pick them up with the mouse.」改成「Choose where cheated ingredients go after they are taken from JEI.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.giveMode": {
+    "value": "作弊所得原料的去向",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Give Mode」改成「Cheated Ingredient Destination」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.cheating.description": {
+    "value": "作弊模式下从JEI给予原料的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options related to Cheating.」改成「Options for giving ingredients from JEI in cheat mode.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.appearance.description": {
+    "value": "JEI布局与界面行为的选项。",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Config options to change the appearance of JEI.」改成「Options for JEI layout and screen behavior.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "jei.config.client.appearance": {
+    "value": "界面",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Appearance」改成「Interface」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showUses2": {
+    "value": "显示悬停原料的用途（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Uses」改成「Show Uses for Hovered Ingredient (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showUses": {
+    "value": "显示悬停原料的用途",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Uses」改成「Show Uses for Hovered Ingredient」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showRecipe2": {
+    "value": "显示悬停原料的配方（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Recipe」改成「Show Recipe for Hovered Ingredient (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.showRecipe": {
+    "value": "显示悬停原料的配方",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Show Recipe」改成「Show Recipe for Hovered Ingredient」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.cheatItemStack2": {
+    "value": "作弊获得1组物品（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Cheat 1 Stack」改成「Cheat One Stack (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
+   "key.jei.cheatOneItem2": {
+    "value": "作弊获得1个物品（备用）",
+    "why": "2.2.1 的 jei-1.21.1-neoforge-19.76.1.482 把英文从「Cheat 1 Item」改成「Cheat One Item (Alternate)」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+   },
    "jei.tooltip.bookmarks.tooltips.usage": {
     "value": "[按住“%s”查看配方细节]",
     "why": "2.2.1 的 JEI 19.76.1 与 1.3.0 的 19.53.0 英文逐字相同，仍是「按住」。1.2.0 的 JEI 是按一下。"

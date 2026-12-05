@@ -1,0 +1,7 @@
+{
+ "_why": "整合包 1.2.0 的 manifest 里有 1 个文件在 CurseForge 上已经取不到：fileID 8359975（projectID 1447622，complete-cobblemon-collection-myths-and-legends-compat-2.1.0.jar）。/download 接口返回 404，CI 重试三轮结果相同。站点文件元数据里也没有文件名，CDN 那条路走不通。这一版入库时它还下得到，versions/db/1.2.0/jars.json 里记着它的 sha256。理由同 atm10-zh-cn 的 versions/8.2/unobtainable.json：缺一个 jar 建出来的版本库，「missing」的判定可能是假的，所以缺的每一个都要登记。\n\n这一版缺口的边界：现有 VaultPatcher 模块在 1.2.0 的版本库里，没有一个类落在这个 jar 上。",
+ "_recorded": "2026-12-06",
+ "files": {
+  "8359975": {"projectID": 1447622, "http": 404}
+ }
+}

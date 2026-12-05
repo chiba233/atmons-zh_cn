@@ -778,5 +778,19 @@
   "key.ftbquests.gui_editor.reset_object": "强制重置悬停对象",
   "key.ftbquests.gui_editor.save": "立即保存任务",
   "ftbquests.file.defaults.reward_team_by_type": "奖励“按类型每队奖励”",
-  "ftbquests.gui.edit_tooltip": "快捷键：Alt + 左键"
+  "ftbquests.gui.edit_tooltip": "快捷键：Alt + 左键",
+  "ftbquests.image.aspect": "宽高比提示",
+  "ftbquests.quest_link.hide_dependency_lines": "隐藏依赖线",
+  "ftbquests.quest_link.hide_dependency_lines.tooltip": "控制指向此链接的依赖线是否显示。默认：跟随所链接的任务",
+  "ftbquests.gui.resize": "调整大小",
+  "ftbquests.gui.rotate": "旋转",
+  "ftbquests.gui.rotate_angle": "旋转：%s°",
+  "ftbquests.gui.rotate_hint_ctrl": "Ctrl：关闭吸附（吸附步长 15°）",
+  "ftbquests.gui.resize_size": "尺寸：%s x %s",
+  "ftbquests.gui.resize_hint_shift": "Shift：锁定宽高比",
+  "ftbquests.gui.resize_hint_ctrl": "Ctrl：关闭吸附（吸附步长 1/16）",
+  "ftbquests.gui.resize_hint_cancel": "Esc：取消",
+  "ftbquests.gui.dependency_line_visibility": "依赖线可见性",
+  "ftbquests.task.ftbquests.custom.recipe_focus": "配方聚焦物品",
+  "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "不为空时，点击任务会在当前的配方查看模组中显示这个物品的配方\n这个自定义任务有相关物品时可以用上"
 }

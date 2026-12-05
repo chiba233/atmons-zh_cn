@@ -30,5 +30,6 @@
  "gui.waystones.manage_waystones.hide_waystone": "隐藏传送石碑",
  "gui.waystones.manage_waystones.show_waystone": "显示传送石碑",
  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones": "允许所有人管理全局传送石碑",
- "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip": "设为 true 时，所有人都可以管理全局传送石碑。"
+ "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip": "设为 true 时，所有人都可以管理全局传送石碑。",
+  "gui.waystones.manage_groups.limit_reached": "已达到分组上限"
 }

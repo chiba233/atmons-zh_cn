@@ -1,0 +1,8 @@
+{
+ "edits": {
+  "kubejs/startup_scripts/CustomAdditions.js": {
+   "which": [6, 7, 8],
+   "why": "与 1.3.0 相同：2.2.1 的 overrides 里仍搜不到 Liquid Souls / Unrefined Liquid Souls / Liquid Aureal，也搜不到 liquid_souls / liquid_aureal，三种流体的定义不在。1.2.0 仍然有，所以映射不能删。上游哪天把它们加回来，apply_one 会当场报「登记已经过期」。"
+  }
+ }
+}

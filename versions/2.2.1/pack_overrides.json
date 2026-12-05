@@ -505,8 +505,8 @@
     "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Gets the text content of a stored vari…」改成「Gets the text content of a stored vari…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "fancymenu.placeholders.negate_number.desc": {
-    "value": "将给定数字转为负数后返回。\n如果数字本来就是负数或 0，就原样返回。",
-    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Returns the negation of the given numb…」改成「Returns the given number as a negative…」，模组自带中文随之更新，这里沿用它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "value": "把给定数字变成负数返回。\n如果给定数字本来就是负数或零，就原样返回。",
+    "why": "2.2.1 的 fancymenu_neoforge_3.11.0_MC_1.21.1 把英文从「Returns the negation of the given numb…」改成「Returns the given number as a negative…」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "fancymenu.placeholders.video_background_paused_state.desc": {
     "value": "按标识符返回 Video 菜单背景的暂停状态。\n如果背景已暂停，则返回 'true'，否则返回 'false'。\n\n要获取背景的标识符，右键编辑器背景，\n然后点“复制背景标识符”。",
@@ -537,7 +537,7 @@
     "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「%s RF/t」改成「%s RF」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "gui.logisticsnetworks.computer.lnet_invalid_file": {
-    "value": "无效的 .lnet：%s",
+    "value": ".lnet 文件无效：%s",
     "why": "2.2.1 的 logisticsnetworks-1.21.1-1.18.1 把英文从「Invalid .lnet file」改成「Invalid .lnet: %s」。这份 jar 与 atm10sky-zh_cn 2.5.0 是同一份，译文照抄它。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "gui.logisticsnetworks.node.filter.unfilterable": {
@@ -585,8 +585,8 @@
     "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「Script files are accessible via the &oworld/integratedscripting/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」改成「Script files are accessible via the &oworld/integratedscripting/scripting-disks/&r directory (see &osaves/&r for singleplayer worlds). In here, you will find directories for all &lScripting Disks&r by their id. Inside of each &lScripting Disk&r directory, you will find all script files stored in that disk.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "info_book.integratedscripting.terminal.text7": {
-    "value": "编辑器提供有限的语法高亮，并会把第一处语法错误所在的行标成红色。把鼠标悬停在该行上即可看到错误信息。",
-    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「While the editor will perform limited syntax highlighting, it is not able to detect syntax errors at this time. Syntax errors will be reported when executing scripts via &lVariable Cards&r.」改成「The editor performs limited syntax highlighting, and marks the line of the first syntax error in red. Hover over that line to see the error message.」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "value": "编辑器支持有限的语法高亮，并会把第一处语法错误所在的行标成红色。将鼠标悬停在那一行上可以查看错误信息。",
+    "why": "2.2.1 的 integratedscripting-1.21.1-neoforge-1.1.1 把英文从「While the editor will perform limited syntax highlighting, it is not able to detect syntax errors at this time. Syntax errors will be reported when executing scripts via &lVariable Cards&r.」改成「The editor performs limited syntax highlighting, and marks the line of the first syntax error in red. Hover over that line to see the error message.」。译文照抄 atm10-zh-cn 8.5 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "info_book.integratedscripting.writing.methods.text4": {
     "value": "例如，全局函数&oitemstackIsStackable&r接受单个&8物品&0参数，并返回一个&9布尔型&0。相应的对象方法为&oisStackable&r，不接受参数。",
@@ -613,8 +613,8 @@
     "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Insert Image」改成「Insert Line」。这两个按键名在旧版里是互相写反的。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "ftbquests.reward.team_reward": {
-    "value": "每队一份奖励",
-    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Team Reward」改成「Per-Team Reward」。提示框说明开启时整个队伍只发一份，由提交任务的玩家领取。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "value": "每队奖励",
+    "why": "2.2.1 的 ftb-quests-neoforge-2101.1.39 把英文从「Team Reward」改成「Per-Team Reward」。译文照抄 atm10-zh-cn 8.5 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "ftbquests.gui.saved_as_file": {
     "value": "任务已保存至客户端 [%s]",
@@ -623,8 +623,8 @@
   },
   "sophisticatedstorage": {
    "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": {
-    "value": "在储罐和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n可以过滤要泵送的流体",
-    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped」改成「Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped」。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
+    "value": "在储罐和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n允许过滤泵送的流体",
+    "why": "2.2.1 的 sophisticatedstorage-1.21.1-1.6.22.2244 把英文从「Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped」改成「Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped」。译文照抄 atm10sky-zh_cn 2.5.0 对同一句英文的译文。1.2.0、1.3.0 仍是旧英文，公共树那份照旧。"
    },
    "item.sophisticatedstorage.xp_pump_upgrade.tooltip": {
     "value": "在储罐和玩家之间泵送经验",

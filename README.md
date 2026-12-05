@@ -10,7 +10,7 @@
 [![Security](https://img.shields.io/badge/Security-policy-red.svg)](./SECURITY.md)
 [![License](https://img.shields.io/badge/License-GPL--3.0-green.svg)](./LICENSE)
 
-All the Mons 的简体中文汉化补丁，同时支持 1.2.0 与 1.3.0，每个整合包版本一个专属包。
+All the Mons 的简体中文汉化补丁，同时支持 1.2.0、1.3.0 与 2.2.1，每个整合包版本一个专属包。
 
 > 装这一个就够。语言文件、任务书、模组手册、结构名、任务书标题图都在里面，是完整的一份，不是叠加在别家之上的补充包。
 > 不需要先装其他汉化当前置，同时装两份会互相覆盖。整合包装好后直接装本包即可。
@@ -23,8 +23,11 @@ Minecraft 均为 1.21.1。**必须下载与你整合包版本对应的那个包�
 
 | 整合包版本 | NeoForge |
 |---|---|
+| All the Mons 2.2.1 | 21.1.268 |
 | All the Mons 1.3.0 | 21.1.249 |
 | All the Mons 1.2.0 | 21.1.248 |
+
+每个正式版最多为 4 个整合包版本出包。更早的整合包版本，请到 [Releases](../../releases) 里找当时发布的正式版。
 
 ## 客户端包与服务端包
 

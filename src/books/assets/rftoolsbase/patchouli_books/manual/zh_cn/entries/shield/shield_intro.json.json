@@ -16,7 +16,7 @@
     "text"
    ],
    "The Shield Projector keeps mobs in or out and can damage them.$(br2)Place Shield Template blocks next to it or insert a Shape Card. Right-click the projector with a Smart Wrench in wrench mode to form the shield. Right-click again to dismantle it.",
-   "护盾投射仪可以把生物挡在区域外或关在区域内，也能对它们造成伤害。$(br2)在它旁边放置护盾支架，或放入塑形卡片。用处于扳手模式的智能扳手右键投射仪即可生成护盾，再次右键则将其拆除。"
+   "护盾投射仪可以把生物挡在区域外或困在区域内，也能对它们造成伤害。$(br2)在它旁边放置护盾支架，或者放入一张塑形卡片。手持扳手模式的智能扳手右键投射仪即可形成护盾，再次右键则拆除护盾。"
   ]
  ]
 }

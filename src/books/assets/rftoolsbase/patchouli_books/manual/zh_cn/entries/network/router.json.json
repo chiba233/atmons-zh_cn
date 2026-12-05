@@ -16,7 +16,7 @@
     "text"
    ],
    "A Router links XNet Controller networks. To share a channel, name it in the Controller, then give it a published name in the Router. Channels with the same published name and type can connect.",
-   "路由器用于连接多个XNet控制器网络。要共享一个频道，先在控制器中为它命名，再在路由器中为它设置发布名称。发布名称与类型都相同的频道可以互相连接。"
+   "路由器用于连接多个XNet控制器网络。要共享一个频道，先在控制器里为它命名，再在路由器里为它设置发布名称。发布名称与类型都相同的频道即可相连。"
   ],
   [
    [
@@ -25,7 +25,7 @@
     "text"
    ],
    "For a local Controller network, run colored Network Cable to a matching Connector against the Router.$(br2)To link this Router to another Router or a Wireless Router, place a Routing Connector at each end and join them with Routing Network Cable.",
-   "接入本地控制器网络时，用彩色网络线缆连到贴着路由器的同色连接器上。$(br2)要把这台路由器连到另一台路由器或无线路由器，在两端各放一个路由连接器，再用路由网络线缆连起来。"
+   "本地的控制器网络：用彩色网络线缆连到贴着路由器放置的同色连接器上。$(br2)要把这台路由器连到另一台路由器或无线路由器：在两端各放一个路由连接器，再用路由网络线缆把它们连起来。"
   ]
  ]
 }

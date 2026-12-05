@@ -25,7 +25,7 @@
     "text"
    ],
    "Place a Routing Connector against the Wireless Router and another against the regular Router. Join them with Routing Network Cable. Connect the Controller network to the regular Router and publish channels in its GUI.",
-   "在无线路由器和普通路由器旁边各贴放一个路由连接器，用路由网络线缆把两者连起来。再把控制器网络接到普通路由器上，在它的GUI中发布频道。"
+   "在无线路由器旁贴放一个路由连接器，在普通路由器旁再放一个，用路由网络线缆把两者连起来。把控制器网络接到普通路由器上，再在它的界面里发布频道。"
   ]
  ]
 }

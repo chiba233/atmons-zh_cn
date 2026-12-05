@@ -25,7 +25,7 @@
     "text"
    ],
    "You can directly enter the size and offset in the Shape Card.$(br2)The offset is always relative to the Builder. An offset of 0,0,0 places the area with the Builder in the center.$(br2)The Builder reports an error and stops if any axis exceeds the server's configured offset limit.",
-   "你可直接在塑形卡片中输入尺寸与偏移量。$(br2)该偏移量始终相对于建造机。偏移量为0,0,0时，构建区域将以建造机为中心。$(br2)任一轴超出服务器配置的偏移上限时，建造机会报错并停止运行。"
+   "你可直接在塑形卡片中输入尺寸与偏移量。$(br2)该偏移量始终相对于建造机。偏移量为0,0,0时，构建区域将以建造机为中心。$(br2)只要任一轴超出服务器配置的偏移上限，建造机就会报错并停止工作。"
   ],
   [
    [

@@ -25,7 +25,7 @@
     "text"
    ],
    "Routing Network Cable has a white stripe. Use it between Routing Connectors to link Routers and Wireless Routers. For a Controller's local network, use colored Network Cable and matching Connectors.",
-   "路由网络线缆带有白色条纹，用在路由连接器之间，把路由器与无线路由器连起来。控制器的本地网络则使用彩色网络线缆与同色连接器。"
+   "路由网络线缆带有白色条纹，用于在路由连接器之间连接路由器与无线路由器。控制器的本地网络请使用彩色网络线缆与同色连接器。"
   ]
  ]
 }

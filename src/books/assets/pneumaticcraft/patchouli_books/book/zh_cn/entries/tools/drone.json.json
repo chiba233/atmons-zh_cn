@@ -88,7 +88,7 @@
     "text"
    ],
    "There are a couple of other little tricks to be aware of:$(li)Right-clicking a Drone with a $(l:tools/gps_tool)GPS Tool/$ makes it go to the GPS Tool's stored blockpos; may be useful to test Drone pathing.$(li)Hacking a Drone (using the $(l:base_concepts/upgrades#security)Security Upgrade/$ in the Pneumatic Helmet) makes it suspend its program and come to you; useful if its program has left it in a hard-to-reach spot. Hacking it again will resume the program.",
-   "还有几个需要注意的小技巧：$(li)手持$(l:tools/gps_tool)GPS 工具/$右键点击无人机，会让它前往该 GPS 工具所保存的方块坐标；这对测试无人机的寻路可能很有用。$(li)入侵一只无人机（使用气动头盔中的$(l:base_concepts/upgrades#security)安全升级/$）会使它暂停当前程序并来到你身边；如果它的程序让它停在难以到达的位置，这会很有帮助。再次入侵它则会恢复程序运行。"
+   "还有几个需要注意的小技巧：$(li)手持$(l:tools/gps_tool)GPS 工具/$右键点击无人机，会让它前往该 GPS 工具所保存的方块坐标；这对测试无人机的寻路可能很有用。$(li)入侵一架无人机（使用气动头盔中的$(l:base_concepts/upgrades#security)安全升级/$）会使它暂停当前程序并来到你身边；如果它的程序让它停在难以到达的位置，这会很有帮助。再次入侵它则会恢复程序运行。"
   ],
   [
    [
